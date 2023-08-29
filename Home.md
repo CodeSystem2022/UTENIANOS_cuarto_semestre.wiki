@@ -21,8 +21,26 @@ Para todos los que no quieren parar de crecer, les comparto cursos dictados desd
 https://ed.team/blog/que-puedes-estudiar-completamente-gratis-en-edteam-incluye-certificado?utm_source=brevo&utm_campaign=%20Newsletter%20104%20%20cursos%20gratis%20en%20EDteam%20%20no%20premium&utm_medium=email
 
 ## Javascript
-
+[Video de diseño 2](https://drive.google.com/file/d/18cOEBui9FT6Yv_n4FDYmvlC7Cf-XBQVJ/view?usp=drive_link)
 ## Diseño para desarrolladores
+### Diseño Clase 01
+### 1.1 El proceso creativo
+[video diseño 1](https://drive.google.com/file/d/1KvwofJORtXPXyPt_jpJVJsfmWFLQQqv1/view?usp=drive_link)
+### 1.2 Seis conceptos básicos de la composición en diseño
+[Video de diseño 2](https://drive.google.com/file/d/18cOEBui9FT6Yv_n4FDYmvlC7Cf-XBQVJ/view?usp=drive_link)
+### 1.3 1.3 Responsive Desing -> DISEÑO RESPONSIVO
+[Video diseño 3](https://drive.google.com/file/d/1phGeofaNF_vSoU7cxF7lB_NnFSNflGAA/view?usp=drive_link)
+### 1.4 DIFERENTES METODOLOGÍAS
+[Video Diseño 4](https://drive.google.com/file/d/1fCjEGelJIlXY9UuIFCt0F9CPwE-xdIBB/view?usp=drive_link)
+### 1.5 TIPS PARA LA ACCESIBILIDAD Y DISEÑO
+[Video diseño 5](https://drive.google.com/file/d/1xCcSYK6UjZeXhNB7MQbz7iN0w1RVJ37g/view?usp=drive_link)
+### 1.5 1.6 BRIEF Y REQUERIMIENTOS TÉCNICOS
+[Video Diseño 6](https://drive.google.com/file/d/10x9dysNK9yfFA5WBOkgRgFnOem0GF1qZ/view?usp=drive_link)
+### Esquema de diseño Brief.
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/865056a1-e090-43fc-8e05-df4ef3cf5a43)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/c6dc0ecb-1b2e-4af9-887c-968421c08b8a)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/bdf3e33c-04a4-40a5-9fee-c4620f9e04b3)
+
 
 # **METODOLOGÍA DE SISTEMAS 2023**
 ## Java Avanzado
