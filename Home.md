@@ -1,27 +1,42 @@
 Welcome to the UTENIANOS_cuarto_semestre wiki!
-# Desde el equipo Utenianos se crea la wiki con el objetivo de desarrollar los lenguajes Python, Javascript ,Java y Node . Cómo así también diseño para desarrolladores. 
-## Los lenguajes a desarrollar corresponden a las actividades de la Tecnicatura Superior en Programación, en las cátedras de Laboratorio IV Y Metodología de Sistemas 2023 a Cargo del Profesor Ariel Betancud.
+# Desde el equipo Utenianos se crea la wiki con el objetivo de mostrar el marco teórico para el desarrollo de  los lenguajes Python, Javascript ,Java y Node. Cómo así también diseño para desarrolladores. 
+## Las actividades de la Tecnicatura Superior en Programación, en las cátedras de Laboratorio IV y Metodología de Sistemas 2023 están a cargo del Profesor Ariel Betancoud. 
 # **LABORATORIO IV**
 
-## Python
+# Python
 ### Clase 01 Laboratorio con Python
-#### 1.0 Dato importante sobre Visual Studio Code por Tamara Piccini
-https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94092/mod_lesson/intro/VSC%20Extensions%20Server%20%20Share.mp4
-#### 1.1 Comenzamos con el laboratorio de usuario: como tarea se debe crear el UML
-![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/2dd42b0f-e5ea-4a63-9164-dce86fecf04f)
-#### 1.2 Comenzamos a cargar la base de datos -> continuamos con postgresql
-![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/9ac861fe-0217-450e-83e4-9c724d7c9f99)
-![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/00b8b825-c0bb-462c-97d7-6279adf7253b)
-#### 1.3 Vamos a avanzar con la clase entidad Usuario
-#### 1.4 Comenzamos con la Clase de UsuarioDAO
-#### 1.5 Comenzamos las pruebas de la Clase UsuarioDAO y menu_app_usuario
-#### 1.6 Comenzamos a generar las diferentes opciones en menu_app_usuario
-#### 1.7 Prueba final
-Para todos los que no quieren parar de crecer, les comparto cursos dictados desde la escuela de EDteam, todos son gratuitos, aquí esta el enlace:
-https://ed.team/blog/que-puedes-estudiar-completamente-gratis-en-edteam-incluye-certificado?utm_source=brevo&utm_campaign=%20Newsletter%20104%20%20cursos%20gratis%20en%20EDteam%20%20no%20premium&utm_medium=email
+  #### 1.0 Dato importante sobre Visual Studio Code por Tamara Piccini
+  [Video Visual Studio Code ](https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94092/mod_lesson/intro/VSC%20Extensions%20Server%20%20Share.mp4)
+  #### 1.1 Comenzamos con el laboratorio de usuario: como tarea se debe crear el UML
+  ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/2dd42b0f-e5ea-4a63-9164-dce86fecf04f)
+  [video 1 ](https://drive.google.com/file/d/1-cVysuksfoL50bc_rqZxGYbhTg0ea0vJ/view?usp=drive_link)
+  #### 1.2 Comenzamos a cargar la base de datos -> continuamos con postgresql
+  ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/9ac861fe-0217-450e-83e4-9c724d7c9f99)
+  ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/00b8b825-c0bb-462c-97d7-6279adf7253b)
+  [video 2](https://drive.google.com/file/d/1-E9DQ7xrN1vjk4PlCE6_YYuNQlWcVK0L/view?usp=drive_link)
+  #### 1.3 Vamos a avanzar con la clase entidad Usuario
+  [video 3](https://drive.google.com/file/d/1BD1PqDA0TV0H9D13KRwcCVOpClE9prji/view?usp=drive_link)
+  #### 1.4 Comenzamos con la Clase de UsuarioDAO
+  [video 4](https://drive.google.com/file/d/1lDv_tW3s2UPzhT6w99E20d15BYgDXo7N/view?usp=drive_link)
+  [video 5](https://drive.google.com/file/d/1RcfOxogqHQdTfqiu8qSemXMulyQdiBc2/view?usp=drive_link)
+  #### 1.5 Comenzamos las pruebas de la Clase UsuarioDAO y menu_app_usuario
+  [video 6](https://drive.google.com/file/d/1b2VmnrjeSsIRzWQQkOczITjJYSKFqZD0/view?usp=drive_link)
+  #### 1.6 Comenzamos a generar las diferentes opciones en menu_app_usuario
+  [video 7](https://drive.google.com/file/d/1fo83Tq3IVaJ_c_-pQGHgPKQMNflSd3y-/view?usp=drive_link)
+  [video 8](https://drive.google.com/file/d/1EN0ilUDkICjTquF8ABXTZX8by8jdUnPT/view?usp=drive_link)
+  [video 9](https://drive.google.com/file/d/1ceL-VGphZGZ0SaFbpXmUgnn3MHBKy5Eh/view?usp=drive_link)
+  [video 10](https://drive.google.com/file/d/1YEa_p0aop3PCSNkBuiQ0YU4mCbDrdIkv/view?usp=drive_link)
+  #### 1.7 Prueba final
+  Para todos los que no quieren parar de crecer, les comparto cursos dictados desde la escuela de EDteam, todos son gratuitos, aquí esta el enlace:
+  ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/eebbea82-9ad5-4ae2-984c-125404ccbebb)
+  [Curso EDTeam](https://ed.team/blog/que-puedes-estudiar-completamente-gratis-en-edteam-incluye-certificado? 
+  utm_source=brevo&utm_campaign=%20Newsletter%20104%20%20cursos%20gratis%20en%20EDteam%20%20no%20premium&utm_medium=email)
+### Clase 02 Profundizando en Python con Sistemas Numéricos -> Parte 1
+
 
 ## Javascript
 [Video de diseño 2](https://drive.google.com/file/d/18cOEBui9FT6Yv_n4FDYmvlC7Cf-XBQVJ/view?usp=drive_link)
+
 ## Diseño para desarrolladores
 ### Diseño Clase 01
 ### 1.1 El proceso creativo
