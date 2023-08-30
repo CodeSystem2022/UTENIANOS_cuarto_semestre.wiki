@@ -77,6 +77,64 @@ Welcome to the UTENIANOS_cuarto_semestre wiki!
 ### 1.4 Método ejecutarOpciones() -> Parte 1 y 2
 ### 1.5 Comenzamos con las pruebas
 
+##Clase 02 Aplicación de sistema estudiantes con Sistema Spring Boot parte 1
+  ### 2.1 Comenzamos configurando Spring -> Parte 1 y 2
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/a002add7-3542-4725-bf52-93e9a2976f27)
+
+[Vídeo 1 ](https://drive.google.com/file/d/1hGcfVMyXmjNU36JV9piGP181vLm3ziRt/view?usp=drive_link)
+[Vídeo 2](https://drive.google.com/file/d/19pXfE7_JU5qgrDluIqYVDcG9R7_-NjYU/view?usp=drive_link)
+### 2.2 Abrimos el archivo en Intellij -> recuerden que se descarga comprimido en Winrar
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/9751126d-34eb-40d6-b500-5929111a3c89)
+[Vídeo 3](https://drive.google.com/file/d/1fyTiQmaRI3IOEgVAIMsUHNvrvxfUalr-/view?usp=drive_link)
+2.3  Configuración de la base de datos en Spring -> Parte 1 y 2
+[Vídeo 4](https://drive.google.com/file/d/1rGeSB5plZhEXI4HLvHfYevsqr-i5n9E2/view?usp=drive_link)
+[Vídeo 5](https://drive.google.com/file/d/1QPi1xuri1nXMwi4lPP6Cgp2tTFVL10uU/view?usp=drive_link)
+### 2.4 Quitamos los errores y ejecutamos
+[Vídeo 6](https://drive.google.com/file/d/1NEzcqoCnqxpllntYka64DUiAinw2RBSk/view?usp=drive_link)
+
+
+  ### Clase 02 Descargar archivo para proyecto Spring.
+            <!-- [Date and time] [Thread] LoggingLevel : LoggerName - Logging message -->
+            <pattern>[%thread] %-5level: %logger - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Logging levels are, in order of precedence -> TRACE, DEBUG, INFO, WARN and ERROR -->
+    <root level="info">
+        <appender-ref ref="STDOUT"/>
+    </root>
+
+</configuration>
+    <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+
+    <!-- Appender for logging within the console -->
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <!-- Pattern of the console logging -->
+
+            <!-- %d - Date and time -->
+            <!-- %thread - Thread name -->
+            <!-- %level - Log level (%p also works) -->
+            <!-- %logger - Logger name -->
+            <!-- %msg - Log message (%m also works) -->
+            <!-- %n - Line separator -->
+
+            <!-- %d{yyyy-MMM-dd HH:mm:ss} - Custom Date/Time format -->
+            <!-- %-5level - Left justification flag - Use spaces for right padding if characters < 5 -->
+            <!-- %logger{36} - Abbreviate -->
+
+            <!-- [Date and time] [Thread] LoggingLevel : LoggerName - Logging message -->
+            <pattern>[%thread] %-5level: %logger - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Logging levels are, in order of precedence -> TRACE, DEBUG, INFO, WARN and ERROR -->
+    <root level="info">
+        <appender-ref ref="STDOUT"/>
+    </root>
+
+</configuration>    
 
 
 ## Node 
