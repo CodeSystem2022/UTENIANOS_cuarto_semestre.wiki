@@ -77,7 +77,7 @@ Welcome to the UTENIANOS_cuarto_semestre wiki!
 ### 1.4 Método ejecutarOpciones() -> Parte 1 y 2
 ### 1.5 Comenzamos con las pruebas
 
-##Clase 02 Aplicación de sistema estudiantes con Sistema Spring Boot parte 1
+## Clase 02 Aplicación de sistema estudiantes con Sistema Spring Boot parte 1
   ### 2.1 Comenzamos configurando Spring -> Parte 1 y 2
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/a002add7-3542-4725-bf52-93e9a2976f27)
 
@@ -135,6 +135,20 @@ Welcome to the UTENIANOS_cuarto_semestre wiki!
     </root>
 
 </configuration>    
+## Clase 03 Aplicación de Sistema Estudiantes con Spring Boot -> Parte 2
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/1a788a79-59e8-4d63-bbd3-8ea235e48ff9)
+### 3.1 Teoría -> Creación del paquete modelo y la clase entidad Estudiante = Parte 1, 2 y 3
+[video 1](https://drive.google.com/file/d/15Ok4HfGfc6ylq4mSfju-1NUa6GCmDi7B/view?usp=drive_link)
+[video 2](https://drive.google.com/file/d/1IIytKBm-2YIyQmCoiH7HuVbhmwR5ZhcD/view?usp=drive_link)
+[video 3](https://drive.google.com/file/d/1TcSEQrBW59oBtD31DLkNo3a00IZ3fQU9/view?usp=drive_link)
+### 3.2 Creación del paquete repositorio y la Interface -> EstudianteRepositorio = Parte 1, 2 y 3
+[video 4](https://drive.google.com/file/d/1rCjAD4sA6ruNVN-_gKB7xY4lwPhTnDyP/view?usp=drive_link)
+[video 5](https://drive.google.com/file/d/16DQrVvmr6eiJe06_LZZEKudLNHtJUArU/view?usp=drive_link)
+[video 6](https://drive.google.com/file/d/1vUaoWoTZ5u-_gSD3B25yf1T2SdjPK2tg/view?usp=drive_link)
+### 3.3 Creamos el paquete de servicio y la Interface -> IEstudianteServicio
+[video 7](https://drive.google.com/file/d/1Dyxau9dyhkABhPRHM-HFhJL1mJbFzqq5/view?usp=drive_link)
+
+
 
 
 ## Node 
