@@ -108,8 +108,10 @@ Welcome to the UTENIANOS_cuarto_semestre wiki!
  ### 3.3 Creamos el paquete de servicio y la Interface -> IEstudianteServicio
 [video 7](https://drive.google.com/file/d/1Dyxau9dyhkABhPRHM-HFhJL1mJbFzqq5/view?usp=drive_link)
 
-## Node 
+## Node
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/e952e8dc-90f7-47a2-bae7-b1d9523ccf03)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/a4737e40-042e-4c4b-bf22-b947108f3113)
+
 ## Clase 01 Instalaciones para comenzar con Node
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/4b3cda41-ee03-40e6-a3b6-f8890ae14d9c)
  ### 1.1 Ahora veremos las diferentes instalaciones que necesitaremos
