@@ -34,8 +34,51 @@ Welcome to the UTENIANOS_cuarto_semestre wiki!
 ### Clase 02 Profundizando en Python con Sistemas Numéricos -> Parte 1
 
 
-## Javascript
-[Video de diseño 2](https://drive.google.com/file/d/18cOEBui9FT6Yv_n4FDYmvlC7Cf-XBQVJ/view?usp=drive_link)
+
+# Javascript
+
+### Clase 01 E-commerce Básico Parte 01
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/e1375537-b5f9-4c82-b802-96dd71d7ed7e)
+## 1.1 Comenzamos con el proyecto
+https://drive.google.com/file/d/1GUcddhioqnQifqgIV0S6tnbiP-ZuKeeh/view?usp=drive_link
+## 1.2 Cargamos el código html y js
+https://drive.google.com/file/d/1ae7FdZFu5nWDVIrN5txULeYzRTVUYbH9/view?usp=drive_link
+## 1.3 Avanzamos con css y js
+https://drive.google.com/file/d/15tKd8lsVtems-omxHe8vwrXQYV6F62Fc/view?usp=drive_link
+## 1.4 Mostrando detalles finales
+https://drive.google.com/file/d/1O1g110kBpUXDXRQmuJJzYCImU3q1Kj5P/view?usp=drive_link
+
+### Clase 02 E-commerce Básico Parte 02
+## 2.1 Código de botón de compra
+https://drive.google.com/file/d/1XeMo8D93ink34UTWmLRI2NzN3c0JjIYE/view?usp=drive_link
+## 2.2 Código de carrito
+https://drive.google.com/file/d/1pzD00qCXd_7nNPmi_hhzjduQMkvv2b-O/view?usp=drive_link
+## 2.3 Avanzamos con el modal del carrito en el header -> parte 1 y 2 continúa nuestro colaborador
+https://drive.google.com/file/d/17dC5N6sBQ8uOgzXx97hEL2NJu7Ay8Jv2/view?usp=drive_link
+https://drive.google.com/file/d/1s2Q1D1RPNFOEakzOd3lazHRf1tRn0s66/view?usp=drive_link
+
+### Diseño Clase 03 E-commerce Básico Parte 03
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/a6f350e3-e49f-4787-98cd-355509e90f0a)
+## 3.1 Avanzamos en el Body
+https://drive.google.com/file/d/1GJ6w7nMIczUQVZT5gaxzK3CP63XMl4Q2/view?usp=drive_link
+## 3.2 Ahora vamos al Footer
+https://drive.google.com/file/d/1XoMctsXJNM7uNRo4Bh2CrDgdE05kxcJo/view?usp=drive_link
+## 3.3 Configuramos las cantidades de productos
+https://drive.google.com/file/d/1OeIGld_KXEAFQ3hmpghjTsYwMx6Hqv0Z/view?usp=drive_link
+## 3.4 Botones de suma y resta de productos
+https://drive.google.com/file/d/188hpNJIi5I_Id42QTTDEEY-4AeVJntf2/view?usp=drive_link
+## 3.5 Calcular el total de la compra
+[Teclear aquí para VER el video 5](https://drive.google.com/file/d/1uQyYmp4WGfPxIWEVrC5FgT69QHXNCHWd/view?usp=drive_link)
+## 3.6 Eliminar productos del modal -> Parte 1 y 2
+https://drive.google.com/file/d/1BbajxakUS6VEpZ5RgQmwxVKVQu80G_nD/view?usp=drive_link
+https://drive.google.com/file/d/1f3P-FD8oIFt1dYTFrvpwYqtboUf-uQe-/view?usp=drive_link
+
+
+
+
+
+
+
 
 ## Diseño para desarrolladores
 ### Diseño Clase 01
@@ -58,6 +101,7 @@ Welcome to the UTENIANOS_cuarto_semestre wiki!
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/865056a1-e090-43fc-8e05-df4ef3cf5a43)
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/c6dc0ecb-1b2e-4af9-887c-968421c08b8a)
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/bdf3e33c-04a4-40a5-9fee-c4620f9e04b3)
+
 ### Diseño Clase 02
 ## 2.1 El proceso creativo, diseño UX
 [Vídeo 1 ](https://drive.google.com/file/d/1W15jkLMCRyHi80qDBXsCxykj9RDfLV6-/view?usp=drive_link)
@@ -66,6 +110,9 @@ Welcome to the UTENIANOS_cuarto_semestre wiki!
 ## 2.3 Definición de diseño UI≤ Diseño de interfaz de usuario.
 [Vídeo 3](https://drive.google.com/file/d/1XbUszg-XMkkjKAhx5yOcmWFe6aVRM4n7/view?usp=drive_link)
 ### 2.4 Comenzamos con la teoría del color
+
+
+
 
 # **METODOLOGÍA DE SISTEMAS 2023**
 ## Java Avanzado
