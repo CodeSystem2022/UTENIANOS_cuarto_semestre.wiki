@@ -173,13 +173,13 @@ https://drive.google.com/file/d/1KG6VK9BnuM6vnqZdzPOlavbk9OSgvnHJ/view?usp=drive
 [Teclear aquí para VER el video 3](https://drive.google.com/file/d/1J8pbik5Nqa0AfbsVYC1vgzjbEKDO9Vmq/view?usp=drive_link)
 ### 4.2 Comenzamos con la capa de presentación
 ### Parte 1 -> Implementación de CommandLineRunner
-https://drive.google.com/file/d/1iU0a0oZrFIrPjbtU0Pn29E9TZ6hiCT5M/view?usp=drive_link
+[video 1](https://drive.google.com/file/d/1iU0a0oZrFIrPjbtU0Pn29E9TZ6hiCT5M/view?usp=drive_link)
 ### Parte 2 -> Creamos el objeto Logger
-https://drive.google.com/file/d/1V2rSuLpNP_JdFqzegpu5LMhdxhzwHXjE/view?usp=drive_link
+[video 2](https://drive.google.com/file/d/1V2rSuLpNP_JdFqzegpu5LMhdxhzwHXjE/view?usp=drive_link)
 ### Parte 3 -> Configuración básica del main
-https://drive.google.com/file/d/14uPqXtpi16JGgNQl7RmFx7HwtCeKYOHv/view?usp=drive_link
+[video 3](https://drive.google.com/file/d/14uPqXtpi16JGgNQl7RmFx7HwtCeKYOHv/view?usp=drive_link)
 ### Parte 4 -> Ejecución y limpieza de consola
-https://drive.google.com/file/d/1J-_hsjGeQZNkZN0u8qkwFnjuWCSLTS2Y/view?usp=drive_link
+[video 4](https://drive.google.com/file/d/1J-_hsjGeQZNkZN0u8qkwFnjuWCSLTS2Y/view?usp=drive_link)
 
 
 
@@ -199,22 +199,22 @@ https://drive.google.com/file/d/1J-_hsjGeQZNkZN0u8qkwFnjuWCSLTS2Y/view?usp=drive
 https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94196/mod_lesson/intro/Integrate%2BCI%2BCD.gif
 ### Vamos a continuar con Node -> ahora comenzamos con algo de código y terminal
 ### 2.1 Viendo variables let y const , con ejecución en terminal
-https://drive.google.com/file/d/1zFKYRpC8vmWCxDF6EX38C9hhpJ2cPUYV/view?usp=drive_link
+[video 1](https://drive.google.com/file/d/1zFKYRpC8vmWCxDF6EX38C9hhpJ2cPUYV/view?usp=drive_link)
 ### 2.2 Terminamos con un hola mundo y añadimos buena información sobre Node
-https://drive.google.com/file/d/1Wk_Szw1RwI6HBtCVtBSoyvAsFYIEf5ul/view?usp=drive_link
+[video 2](https://drive.google.com/file/d/1Wk_Szw1RwI6HBtCVtBSoyvAsFYIEf5ul/view?usp=drive_link)
 
 ## Clase 03 Comenzamos con pruebas en ejecución
 ### 3.1 Función flecha con template String
-https://drive.google.com/file/d/1fsULgMR9pgArZVwtyVlxadywTW1Jn6F-/view?usp=drive_link
+[video 1](https://drive.google.com/file/d/1fsULgMR9pgArZVwtyVlxadywTW1Jn6F-/view?usp=drive_link)
 ### 3.2 Utilizamos el setTimeOut y hacemos pruebas en ejecución
 [Teclear aquí para VER el video 2](https://drive.google.com/file/d/1JyLXZ7vw2FtN8gNxDDco5wduLWfWkjE2/view?usp=drive_link)
 
 ## Clase 04 Profundizamos la teoría en Node
 ### 4.1 Aclarando teorías
+[video 1}](https://drive.google.com/file/d/1Lw4LHcfjZU2ovBudGLXPMc7w0rRgMIej/view?usp=drive_link)
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/060a0bb2-37a2-49c1-9bb5-0c0d5d2d7c9e)
-https://drive.google.com/file/d/1Lw4LHcfjZU2ovBudGLXPMc7w0rRgMIej/view?usp=drive_link
+[video 2](https://drive.google.com/file/d/1ESRgv_elaHGwUkZX4Ek5nEmaKQxYplqe/view?usp=drive_link)
 ### 4.2 EventLoop -> bucle de elementos Parte 1 y 2
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/33e4358b-de1a-4d71-b0ef-ab80efab3feb)
-https://drive.google.com/file/d/1ESRgv_elaHGwUkZX4Ek5nEmaKQxYplqe/view?usp=drive_link
-https://drive.google.com/file/d/1pySaw145ciOWA1sOIc_duXRHKkM1fblm/view?usp=drive_link
+[video node 3](https://drive.google.com/file/d/1pySaw145ciOWA1sOIc_duXRHKkM1fblm/view?usp=drive_link)
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/01ad7c4f-ddfd-4ecd-9e67-6dc019120233)
