@@ -115,19 +115,26 @@ https://drive.google.com/file/d/1f3P-FD8oIFt1dYTFrvpwYqtboUf-uQe-/view?usp=drive
 
 
 # **METODOLOGÍA DE SISTEMAS 2023**
+
 ## Java Avanzado
 ### Clase 01 Aplicación Sistema Estudiantes Parte 3
 ###  1.1 Método eliminar estudiante y prueba
-
+https://drive.google.com/file/d/1DXPbegAs6DAIThBfS-oSU1tk3ZQBHo2n/view?usp=drive_link
+https://drive.google.com/file/d/1b1Yc5dvHGWZzk8YGcesGhe3HjqLu5Fsq/view?usp=drive_link
 ### 1.2 Creamos el main -> SistemaEstudiantesApp.java
+https://drive.google.com/file/d/118Jlzpt8cSYzI_NOOY7Rwi1n0YCK3A9E/view?usp=drive_link
+https://drive.google.com/file/d/1cOe9ElCd6q7JcWDy7DNyEUkdXIy-5qX4/view?usp=drive_link
 ### 1.3 Método mostrarMenu()
+https://drive.google.com/file/d/1e0UPnsd6Gyt5hmpXt78SXyuXiS_3Rdi1/view?usp=drive_link
 ### 1.4 Método ejecutarOpciones() -> Parte 1 y 2
+https://drive.google.com/file/d/1x4WtUE9rLGysURFx17xIJ_FTypc2HF8M/view?usp=drive_link
+https://drive.google.com/file/d/1PgvQ3BIz1CqxBsmolBDPJy_ulhYIsIvn/view?usp=drive_link
 ### 1.5 Comenzamos con las pruebas
+https://drive.google.com/file/d/1JEY4oj3MaXbUw4MC6myRpLNrVkrJS7vn/view?usp=drive_link
 
 ## Clase 02 Aplicación de sistema estudiantes con Sistema Spring Boot parte 1
  ### 2.1 Comenzamos configurando Spring -> Parte 1 y 2
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/a002add7-3542-4725-bf52-93e9a2976f27)
-
 [Vídeo 1 ](https://drive.google.com/file/d/1hGcfVMyXmjNU36JV9piGP181vLm3ziRt/view?usp=drive_link)
 [Vídeo 2](https://drive.google.com/file/d/19pXfE7_JU5qgrDluIqYVDcG9R7_-NjYU/view?usp=drive_link)
  ### 2.2 Abrimos el archivo en Intellij -> recuerden que se descarga comprimido en Winrar
@@ -138,9 +145,9 @@ https://drive.google.com/file/d/1f3P-FD8oIFt1dYTFrvpwYqtboUf-uQe-/view?usp=drive
 [Vídeo 5](https://drive.google.com/file/d/1QPi1xuri1nXMwi4lPP6Cgp2tTFVL10uU/view?usp=drive_link)
  ### 2.4 Quitamos los errores y ejecutamos
 [Vídeo 6](https://drive.google.com/file/d/1NEzcqoCnqxpllntYka64DUiAinw2RBSk/view?usp=drive_link)
+[¿Cuándo usar SQL y cuándo NoSQL?](https://ed.team/blog/cuando-usar-sql-y-cuando-nosql?utm_source=brevo&utm_campaign=%20Newsletter%20110%20%20cundo%20usar%20SQL%20y%20cuando%20NoSQL%20%20no%20premium%20%20promo%20EDweekend%20rezagados_copy&utm_medium=email)
 
 
- ### Clase 02 Descargar archivo para proyecto Spring.
 
  ## Clase 03 Aplicación de Sistema Estudiantes con Spring Boot -> Parte 2
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/1a788a79-59e8-4d63-bbd3-8ea235e48ff9)
@@ -154,6 +161,28 @@ https://drive.google.com/file/d/1f3P-FD8oIFt1dYTFrvpwYqtboUf-uQe-/view?usp=drive
 [video 6](https://drive.google.com/file/d/1vUaoWoTZ5u-_gSD3B25yf1T2SdjPK2tg/view?usp=drive_link)
  ### 3.3 Creamos el paquete de servicio y la Interface -> IEstudianteServicio
 [video 7](https://drive.google.com/file/d/1Dyxau9dyhkABhPRHM-HFhJL1mJbFzqq5/view?usp=drive_link)
+https://drive.google.com/file/d/1zFKYRpC8vmWCxDF6EX38C9hhpJ2cPUYV/view?usp=drive_link
+## Clase 04 Aplicación de Sistema Estudiantes con Spring Boot -> Parte 3
+### 4.1 Implementación de la Interface IEstudianteServicio
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/2ca05f08-0b78-43e9-a6e8-f35c2567ac9b)
+### Parte 1 -> Método listarEstudiante
+https://drive.google.com/file/d/1KG6VK9BnuM6vnqZdzPOlavbk9OSgvnHJ/view?usp=drive_link
+### Parte 2 -> Método buscarEstudiantePorId
+[Teclear aquí para VER el video 2](https://drive.google.com/file/d/1s_IUwQ6fCL0cD1yDHKTDY_1Pp-pzFLC6/view?usp=drive_link)
+### Parte 3 -> Método guardarEstudiante y eliminarEstudiante}
+[Teclear aquí para VER el video 3](https://drive.google.com/file/d/1J8pbik5Nqa0AfbsVYC1vgzjbEKDO9Vmq/view?usp=drive_link)
+### 4.2 Comenzamos con la capa de presentación
+### Parte 1 -> Implementación de CommandLineRunner
+https://drive.google.com/file/d/1iU0a0oZrFIrPjbtU0Pn29E9TZ6hiCT5M/view?usp=drive_link
+### Parte 2 -> Creamos el objeto Logger
+https://drive.google.com/file/d/1V2rSuLpNP_JdFqzegpu5LMhdxhzwHXjE/view?usp=drive_link
+### Parte 3 -> Configuración básica del main
+https://drive.google.com/file/d/14uPqXtpi16JGgNQl7RmFx7HwtCeKYOHv/view?usp=drive_link
+### Parte 4 -> Ejecución y limpieza de consola
+https://drive.google.com/file/d/1J-_hsjGeQZNkZN0u8qkwFnjuWCSLTS2Y/view?usp=drive_link
+
+
+
 
 ## Node
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/e952e8dc-90f7-47a2-bae7-b1d9523ccf03)
@@ -165,5 +194,13 @@ https://drive.google.com/file/d/1f3P-FD8oIFt1dYTFrvpwYqtboUf-uQe-/view?usp=drive
 [video 1](https://drive.google.com/file/d/1UgRWGoa34rnxWXldX6cYf3gf7VmXF-Bd/view?usp=drive_link)
  ### 1.2 Comenzamos con Información importante y necesaria
 [video 2](https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36213#:~:text=Teclear%20aqu%C3%AD%20para%20VER%20el%20video%202)
+ ### 2.2 Terminamos con un hola mundo y añadimos buena información sobre Node
+https://drive.google.com/file/d/1Wk_Szw1RwI6HBtCVtBSoyvAsFYIEf5ul/view?usp=drive_link
+
+## Clase 03 Comenzamos con pruebas en ejecución
+### 3.1 Función flecha con template String
+https://drive.google.com/file/d/1fsULgMR9pgArZVwtyVlxadywTW1Jn6F-/view?usp=drive_link
+### 3.2 Utilizamos el setTimeOut y hacemos pruebas en ejecución
+[Teclear aquí para VER el video 2](https://drive.google.com/file/d/1JyLXZ7vw2FtN8gNxDDco5wduLWfWkjE2/view?usp=drive_link)
 
 
