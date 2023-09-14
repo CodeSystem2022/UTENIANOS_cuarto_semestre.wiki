@@ -162,6 +162,7 @@ https://drive.google.com/file/d/1JEY4oj3MaXbUw4MC6myRpLNrVkrJS7vn/view?usp=drive
  ### 3.3 Creamos el paquete de servicio y la Interface -> IEstudianteServicio
 [video 7](https://drive.google.com/file/d/1Dyxau9dyhkABhPRHM-HFhJL1mJbFzqq5/view?usp=drive_link)
 https://drive.google.com/file/d/1zFKYRpC8vmWCxDF6EX38C9hhpJ2cPUYV/view?usp=drive_link
+
 ## Clase 04 Aplicación de Sistema Estudiantes con Spring Boot -> Parte 3
 ### 4.1 Implementación de la Interface IEstudianteServicio
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/2ca05f08-0b78-43e9-a6e8-f35c2567ac9b)
@@ -180,6 +181,17 @@ https://drive.google.com/file/d/1KG6VK9BnuM6vnqZdzPOlavbk9OSgvnHJ/view?usp=drive
 [video 3](https://drive.google.com/file/d/14uPqXtpi16JGgNQl7RmFx7HwtCeKYOHv/view?usp=drive_link)
 ### Parte 4 -> Ejecución y limpieza de consola
 [video 4](https://drive.google.com/file/d/1J-_hsjGeQZNkZN0u8qkwFnjuWCSLTS2Y/view?usp=drive_link)
+
+## Clase 05 Aplicación de Sistema Estudiantes con Spring Boot -> Parte 4
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/0bab2fef-ab3e-4f1c-8f27-f6a43db43bbb)
+### 5.1 Orientación hacía la buena configuración
+[Video 1](https://drive.google.com/file/d/1_LWgR_r9EZxJn2idzLj6c2WE4kXppgDa/view?usp=drive_link)
+### 5.2 Aplicación en las teorías
+[video 2](https://drive.google.com/file/d/1iaR3zUz8s82X9_GQzFT0SukksALsqRuY/view?usp=drive_link)
+### 5.3 Teoría y menú
+https://miro.com/app/board/uXjVMyMPEYY=/?share_link_id=372875333564
+https://drive.google.com/file/d/1igErhJPd9izdmhhsqwS7-QF2myJIenn2/view?usp=drive_link 
+
 
 
 
