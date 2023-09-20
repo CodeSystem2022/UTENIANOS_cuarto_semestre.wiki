@@ -243,3 +243,16 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94196/mod_lesson/intro/Inte
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/33e4358b-de1a-4d71-b0ef-ab80efab3feb)
 [video node 3](https://drive.google.com/file/d/1pySaw145ciOWA1sOIc_duXRHKkM1fblm/view?usp=drive_link)
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/01ad7c4f-ddfd-4ecd-9e67-6dc019120233)
+
+## Clase 05 Ejecutamos viendo la asincronía de Node- Continuamos con Node y sus características fundamentales a la hora de ejecutar desde la terminal: 
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94199/mod_lesson/intro/0_C0CTS9jWvIwiNAQ8.gif
+### 5.1 Explicación utilizando el archivo monohilo.js
+[VIDEO 1](https://drive.google.com/file/d/1o72ofg7ABakmAD1nagodDaVVY-5tiDXM/view?usp=drive_link)
+### 5.2 Creamos un setInterval iterado como un ciclo for
+[VIDEO 2](https://drive.google.com/file/d/1NzWnBA5cU-pbPhgCf07wgVyoGgv511lM/view?usp=drive_link)
+### 5.3 Creamos un error
+[VIDEO 3](https://drive.google.com/file/d/1bk6f2Z628IaL9YO_eDMXFm5i31jBcztE/view?usp=drive_link)
+### 5.4 Ejecutamos para aclarar conceptos
+[VIDEO 4](https://drive.google.com/file/d/1T15JI0gXoAqAzNXAnzmLFOZtg-GAOIML/view?usp=drive_link)
+
+
