@@ -191,6 +191,19 @@ https://drive.google.com/file/d/1KG6VK9BnuM6vnqZdzPOlavbk9OSgvnHJ/view?usp=drive
 ### 5.3 Teoría y menú
 https://miro.com/app/board/uXjVMyMPEYY=/?share_link_id=372875333564
 https://drive.google.com/file/d/1igErhJPd9izdmhhsqwS7-QF2myJIenn2/view?usp=drive_link 
+### 5.4 Comenzamos con el Método ejecutarOpciones
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94186/mod_lesson/intro/imagenes-blog-webs.png
+### Parte 1 -> listarEstudiantes
+[video 4](https://drive.google.com/file/d/1-maO3v_2dtNComqlpZrI5mYxicYLdaY4/view?usp=drive_link)
+### Parte 2 -> buscarEstudiantePorId y agregarEstudiante
+[video 5](https://drive.google.com/file/d/14oT-yQc5wcnf2wwTCRvxOOCvxsQb6a8X/view?usp=drive_link)
+### Parte 3 -> modificarEstudiante
+[video 6](https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36244#:~:text=Teclear%20aqu%C3%AD%20para%20VER%20el%20video%206)
+### Parte 4 -> eliminarEstudiante y salir
+[video 7](https://drive.google.com/file/d/1oRth7xeDx2iTmnbPBlNgxC6Psh6jsWN5/view?usp=drive_link)
+### 5.5 Ejecutamos y hacemos todas las prueba
+[video 8](https://drive.google.com/file/d/1aZvOkAWr4rAel1O7RqVsr62DbU_ChyRQ/view?usp=drive_link)
+
 
 
 
