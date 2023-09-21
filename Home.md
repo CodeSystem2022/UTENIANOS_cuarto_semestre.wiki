@@ -219,7 +219,7 @@ Hoy comenzamos con un nuevo proyecto utilizando las tecnologías de SpringBoot y
 [descargar](https://drive.google.com/file/d/1Rdm9c66cHmEYzkiFzQC2uLXmkT-a6jFa/view?usp=drive_link)
 ## Parte 3 -> Conexión a la base de datos => Parte 1 y 2
 [video 5](Teclear aquí para VER el video 5)
-[video 5](https://drive.google.com/file/d/1qFISlSMUR5cMXqXfS8yadD3SIFs_LfKv/view?usp=drive_link)
+[video 6]((https://drive.google.com/file/d/1qFISlSMUR5cMXqXfS8yadD3SIFs_LfKv/view?usp=drive_link))
 
 
 
@@ -271,5 +271,16 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94199/mod_lesson/intro/0_C0
 [VIDEO 3](https://drive.google.com/file/d/1bk6f2Z628IaL9YO_eDMXFm5i31jBcztE/view?usp=drive_link)
 ### 5.4 Ejecutamos para aclarar conceptos
 [VIDEO 4](https://drive.google.com/file/d/1T15JI0gXoAqAzNXAnzmLFOZtg-GAOIML/view?usp=drive_link)
+
+## Clase 6  Variables de Entorno
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94200/mod_lesson/intro/nodejs-banner.png
+### Continuamos con Node, ahora con variables de entorno 6.1 Configurar variables de entorno
+[video 1](https://drive.google.com/file/d/1_91ft3ZKckeoTmxjqqsatIJq_KMFVBQu/view?usp=drive_link)
+### 6.2 Pruebas para aclarar conceptos
+[video 2](https://drive.google.com/file/d/15IrSumbCVR14VbK1HQbQfU9OvKV5VGry/view?usp=drive_link)
+### 6.3 Buenas prácticas en Node
+[video 3](https://drive.google.com/file/d/108udcczxU9IafN7l1PzBPohfjreyRwjE/view?usp=drive_link)
+
+
 
 
