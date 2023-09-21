@@ -204,6 +204,23 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94186/mod_lesson/intro/imag
 ### 5.5 Ejecutamos y hacemos todas las prueba
 [video 8](https://drive.google.com/file/d/1aZvOkAWr4rAel1O7RqVsr62DbU_ChyRQ/view?usp=drive_link)
 
+## Clase 6 Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 01
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94187/mod_lesson/intro/1_35DRm_SSFTwVPBYM4V1D8Q.jpg
+Hoy comenzamos con un nuevo proyecto utilizando las tecnologías de SpringBoot y Swing
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/b077744d-c7b8-4409-ace6-6216b0cb60b4)
+## 6.1 Comenzamos presentando el brief del proyecto
+[video 1](https://drive.google.com/file/d/1OVQPF1cEhQlLxFAiNGa4R6ZOyC40Pzmh/view?usp=drive_link)
+## 6.2 Configuración y descarga del proyecto
+[video 2](https://drive.google.com/file/d/1noKO1pysk97ZiG8nywz8acjCd6nCBFNq/view?usp=drive_link)
+## 6.3 Abrimos el proyecto y configuramos Parte 1 -> Abrir proyecto
+[video 3](https://drive.google.com/file/d/1jMuBTMhSssMexJYRFhqgfIDY-nsAyWKW/view?usp=drive_link)
+## Parte 2 -> log-back.xml y commit
+[video 4](https://drive.google.com/file/d/11jYuho9_uCLT0h4TlmMmEFI9g4yITzBj/view?usp=drive_link)
+[descargar](https://drive.google.com/file/d/1Rdm9c66cHmEYzkiFzQC2uLXmkT-a6jFa/view?usp=drive_link)
+## Parte 3 -> Conexión a la base de datos => Parte 1 y 2
+[video 5](Teclear aquí para VER el video 5)
+[video 5](https://drive.google.com/file/d/1qFISlSMUR5cMXqXfS8yadD3SIFs_LfKv/view?usp=drive_link)
+
 
 
 
