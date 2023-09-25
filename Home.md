@@ -182,6 +182,34 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94227/mod_lesson/intro/ecom
 [video 9](https://drive.google.com/file/d/1Dxppjnrseviqb1UnShFLu5vOLkpHMLQ7/view?usp=drive_link)
 [video 10](https://drive.google.com/file/d/10idTrkvfVcgjcM2zyubDBNY3n4KfdLI9/view?usp=drive_link)
 
+## Clase 05 Proyecto con stack pern por Daniel Guerrero -> Parte 1
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94228/mod_lesson/intro/database-performance-issues-1024x410.jpeg
+### EL STACK ES -> PERN => PostgreSQL, Express, Node, React
+### 5.1 Introducción al proyecto -> Parte 1 y 2
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94228/mod_lesson/intro/Captura%20de%20pantalla%20%28115%29.jpg
+[video 1](https://drive.google.com/file/d/1-tyevBr8v12rJEv9BI5Bp69kNLJ8QOm-/view?usp=drive_link)
+[video 2](https://drive.google.com/file/d/1l6U-kT5LQxlzeHnAVJu1U29DxrBDbV4b/view?usp=drive_link)
+### 5.2 Instalación de dependencias para producción -> npm init -y
+[video 3](https://drive.google.com/file/d/147-Mc0xV1JJiN5ijwXNNA-8dCnVfq7Ot/view?usp=drive_link)
+### npm i express cookie-parser cors morgan pg zod md5 jsonwebtoken express-promise-router
+### 5.3 Instalación de dependencias para desarrollo -> npm i nodemon eslint -D
+[VIDEO 4](https://drive.google.com/file/d/1SMMMglj3Hkn1uNoN2pGACLKP0E95aYnT/view?usp=drive_link)
+### 5.4 Creación de las carpetas para el backend
+[video 5](https://drive.google.com/file/d/1UmWMy93TZIcHL_oEvFeLmZB8Y_u9vF4E/view?usp=drive_link)
+### 5.5 Creación de la carpeta para la base de datos
+[Vídeo 6](https://drive.google.com/file/d/1V58ZHGGkuMsqQF7-d0fc8UowfV7e_f2A/view?usp=drive_link)
+### 5.6 Creación del servidor de express
+[video 7](https://drive.google.com/file/d/1efdBV8HvL050ZuwxcYLMlWrfkkpJpXX5/view?usp=drive_link)
+### 5.7 Lanzamiento del servidor -> Parte 1 y 2
+[video 8](https://drive.google.com/file/d/1g4k4GLsXcclQb5M7eSxfWZ8G-bcJxWg_/view?usp=drive_link)
+[video 9](https://drive.google.com/file/d/1pFIo1aSKKrV2uRY5d9zKrVcVgH4KNWoy/view?usp=drive_link)
+## 5.8 Añadiendo cosas al servidor -> Parte 1, 2 y 3
+[video 10](https://drive.google.com/file/d/1FRCKM6bmiBdpllwpXzbhbnlpKlCZX1Pa/view?usp=drive_link)
+[video 11](https://drive.google.com/file/d/1Kj4P7nN_RA3Dlb_WYYDcalRuXDEp860t/view?usp=drive_link)
+[video 12](https://drive.google.com/file/d/1xGPnN86mgs-EEVEGmdjDwOZkXRiAd3TZ/view?usp=drive_link)
+
+
+
 
 
 
