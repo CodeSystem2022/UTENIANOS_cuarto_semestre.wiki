@@ -144,7 +144,7 @@ https://drive.google.com/file/d/1pzD00qCXd_7nNPmi_hhzjduQMkvv2b-O/view?usp=drive
 https://drive.google.com/file/d/17dC5N6sBQ8uOgzXx97hEL2NJu7Ay8Jv2/view?usp=drive_link
 https://drive.google.com/file/d/1s2Q1D1RPNFOEakzOd3lazHRf1tRn0s66/view?usp=drive_link
 
-### Diseño Clase 03 E-commerce Básico Parte 03
+### Clase 03 E-commerce Básico Parte 03
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/a6f350e3-e49f-4787-98cd-355509e90f0a)
 ## 3.1 Avanzamos en el Body
 https://drive.google.com/file/d/1GJ6w7nMIczUQVZT5gaxzK3CP63XMl4Q2/view?usp=drive_link
@@ -159,6 +159,32 @@ https://drive.google.com/file/d/188hpNJIi5I_Id42QTTDEEY-4AeVJntf2/view?usp=drive
 ## 3.6 Eliminar productos del modal -> Parte 1 y 2
 https://drive.google.com/file/d/1BbajxakUS6VEpZ5RgQmwxVKVQu80G_nD/view?usp=drive_link
 https://drive.google.com/file/d/1f3P-FD8oIFt1dYTFrvpwYqtboUf-uQe-/view?usp=drive_link
+
+## Clase 04 E-commerce Básico Parte 04
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94227/mod_lesson/intro/ecommerce-tendencias.jpg
+## 4.1 Contador de productos en el botón del carrito
+[video 1](https://drive.google.com/file/d/1SqE7fK0rTrwilSt0Q1msUpnUqtAozLRv/view?usp=drive_link)
+## 4.2 Comenzamos con el método de pago - Parte 1 -> Instalación = npm init ...creamos un json
+[video 2](https://drive.google.com/file/d/1oBMwT1LL41by4NVuRE35z-Tz3gDwzVyN/view?usp=drive_link)
+## Parte 2 -> Creamos el archivo server.js pegar código de Github
+[video 3](https://drive.google.com/file/d/16ZVF2qY-LfAEQLqE-d7eIcHdfF5N7k1Y/view?usp=drive_link)
+## Parte 3 -> Instalación = npm i express cors mercadopago
+[video 4](https://drive.google.com/file/d/1kKdfoE3TeP6xrCSJBzaHkPRAiFJGRLB9/view?usp=drive_link)
+## Parte 4 -> Integrar mercado pago desde el frontend
+[video 5](https://drive.google.com/file/d/1R8KYDZ3e2TeRHW-Vv0GWv2L48nQMTYt0/view?usp=drive_link)
+## Parte 5 -> Botón de mercado pago
+[Vídeo 6](https://drive.google.com/file/d/1zDS9FqaprJs4KKzOqxWEOY6XSa5eTdDh/view?usp=drive_link)
+## Parte 6 -> Ingresar token y public_key
+[Vídeo 6](https://drive.google.com/file/d/1uLkmExJMvd1c3yIhbscdSF-kPcegJsS8/view?usp=drive_link)
+## Parte 7 -> Probamos los pagos
+[video 8](Parte 7 -> Probamos los pagos)
+## Parte 8 -> Cuentas de prueba
+[video 9](https://drive.google.com/file/d/1Dxppjnrseviqb1UnShFLu5vOLkpHMLQ7/view?usp=drive_link)
+[video 10](https://drive.google.com/file/d/10idTrkvfVcgjcM2zyubDBNY3n4KfdLI9/view?usp=drive_link)
+
+
+
+
 
 
 
