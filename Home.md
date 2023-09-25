@@ -94,6 +94,29 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94212/mod_lesson/intro/1637
 [video 7](https://drive.google.com/file/d/1d2h9boGRWjW00q2PbUbD7QRDOyhxL1CC/view?usp=drive_link)
 [video 8](https://drive.google.com/file/d/1YrV6UClh7jUM7_uTsEMp7Vaob8qs7GBp/view?usp=drive_link)
 
+## Clase 06 Profundizando en String -> Parte 2
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/00eaabf9-492f-4135-b555-987ffb24b8d7)
+### 6.1 Parámetro posicional de tipo String
+[video 1](https://drive.google.com/file/d/1MfBO33S5X1uQRWSLAm_zW479prM8U_36/view?usp=drive_link)
+### 6.2 Avanzamos desde una tupla
+[video 2](https://drive.google.com/file/d/1qweGtrubrzBJKtTRlpEzWDHy3ZG4DIIG/view?usp=drive_link)
+### 6.3 Uso del método format() -> utilizamos place holder Parte -> 1
+[video 3](https://drive.google.com/file/d/1gqYTMrQ6SGoPhxD8jFsEkh03dW2m_01C/view?usp=drive_link)
+### Parte -> 2
+[VIDEO 4](https://drive.google.com/file/d/1tMVLx6OCkwaF_YQjh-8Z3O8LWxPSQ49w/view?usp=drive_link)
+### Parte -> 3
+[video 5](https://drive.google.com/file/d/1kM2V-7iLSpwY6umKKs4tl-joz_OEMt78/view?usp=drive_link)
+### 6.4 Uso del template literal
+[Vídeo 6](https://drive.google.com/file/d/1US46aIp9RtW-T8TkeZe3Hz3sy3gLvkBi/view?usp=drive_link)
+### 6.5 Uso del método print() para dar formato en la salida
+[video 7](https://drive.google.com/file/d/1QfgewOZvg_EeGz2GvKhs7rAFiolbRM5H/view?usp=drive_link)
+### 6.6 Máquinas Virtuales -> Aporte de Francisco Rodeles
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94213/mod_lesson/intro/Virtualizar-Windows-en-Mac-con-una-maquina-virtual-VirtualBox.jpg
+[video 8](https://drive.google.com/file/d/16XQ23ODcUWMoSurIxTDKUXNH_JYowPTf/view?usp=drive_link)
+
+
+
+
 
 
 
