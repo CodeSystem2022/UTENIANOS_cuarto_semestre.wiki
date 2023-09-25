@@ -32,6 +32,49 @@ Welcome to the UTENIANOS_cuarto_semestre wiki!
   [Curso EDTeam](https://ed.team/blog/que-puedes-estudiar-completamente-gratis-en-edteam-incluye-certificado? 
   utm_source=brevo&utm_campaign=%20Newsletter%20104%20%20cursos%20gratis%20en%20EDteam%20%20no%20premium&utm_medium=email)
 ### Clase 02 Profundizando en Python con Sistemas Numéricos -> Parte 1
+## 2.1 Comenzamos con -> Decimal, Binario, Octal y Hexadecimal
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94209/mod_lesson/intro/Sis%20num.png
+[video 1](https://drive.google.com/file/d/1HyXjH03rdgSrerxmeqWlkm1HjtlUNC1M/view?usp=drive_link)
+## 2.2 Seguimos con -> Decimal, Binario, Octal y Hexadecimal Ahora con int('valor', base)
+[video 2](https://drive.google.com/file/d/1Vzw_q7x2qDp7Nf2yfDnyhK-1TM8cs2a0/view?usp=drive_link)
+[video 3](https://drive.google.com/file/d/1VHgE5f2ecPhfFufbI1JeMG7upqKOSEHn/view?usp=drive_link)
+## 2.3 Tipo float como constructor y comienzo de exponencial
+[video 4](https://drive.google.com/file/d/1rCS8uqI5c4Vza5YGnKoRTQRBNU30-wGF/view?usp=drive_link)
+## 2.4 Exponencial negativo y positivo
+[video 5](https://drive.google.com/file/d/1z9q5uL7L3MelHxh9CNaIqO9uZJEj3Xiu/view?usp=drive_link)
+## 2.5 Valor Infinito Positivo y negativo
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94209/mod_lesson/intro/descarga.png?time=1693246099874
+[video 6](https://drive.google.com/file/d/1zpei-fuIV3KnCrxVPMPZXuoSs4mdu_wX/view?usp=drive_link)
+[video 7](https://drive.google.com/file/d/1n8sqfuOiayjw4Yz3V_YNmRJCV32LOC8q/view?usp=drive_link)
+
+## Clase 03 Profundizando con Sistemas Numéricos y String-> Parte 2
+### 1.1 Tipo NaN (Not a Number)
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94210/mod_lesson/intro/0_xUe5HglgQntK4aVJ.jpg
+[video 1](https://drive.google.com/file/d/1Awh9Yc1bYX5GEo7J2DSCh967P62Z0qk9/view?usp=drive_link)
+## 1.2 Tipo Bool 
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94210/mod_lesson/intro/featured.jpg
+## Parte 1 -> Trabajamos con el constructor bool()
+[video 2](https://drive.google.com/file/d/1HSeTaSIkmwNjstjIQ6VF9ptrMENwiCxm/view?usp=drive_link)
+## Parte 2 -> Utilizamos el tipo str (String)
+[video 3](https://drive.google.com/file/d/17HV0ka_Jd-rmsiWxCyXP_UgUN-94A2zx/view?usp=drive_link)
+## Parte 3 -> Trabajamos con las Colecciones
+[video 4](https://drive.google.com/file/d/13G2ASu6iL9knm8y6nD6MS2CjKoDxSEdw/view?usp=drive_link)
+## Parte 4 -> Sentencia de control if else
+[video 5](https://drive.google.com/file/d/10pyOmUfyIYRexIfMbMiiV3U3H0Vb5zV-/view?usp=drive_link)
+## Parte 5 -> Terminamos con ciclos
+[Vídeo 6](https://drive.google.com/file/d/15VG7iMD57PHhcoZFY7yMDEOqQcKjyEzz/view?usp=drive_link)
+## 1.3 Concatenación de String
+[video 7](https://drive.google.com/file/d/1EWgBJt3mK4hXD6WgM3QhOnPgr8u6Hz-K/view?usp=drive_link)
+## 1.4 Clase help()
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/06fb4e6c-a1e2-4acb-8ece-8acbdb9256c7)
+## Parte 1 -> Consulta con la clase str (String)
+[video 8](https://drive.google.com/file/d/1tLwEZzOVZ3vr9gsRi7ZFqJGAJ8aD02qD/view?usp=drive_link)
+## Parte 2 -> Consulta con el módulo math
+[video 9](https://drive.google.com/file/d/1DvDpA1bDfh_vtLEJUPZOZh0msPppLJTP/view?usp=drive_link)
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94210/mod_lesson/intro/image.jpeg
+
+
+
 
 
 
