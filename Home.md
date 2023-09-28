@@ -362,6 +362,22 @@ Hoy comenzamos con un nuevo proyecto utilizando las tecnologías de SpringBoot y
 [video 5](Teclear aquí para VER el video 5)
 [video 6]((https://drive.google.com/file/d/1qFISlSMUR5cMXqXfS8yadD3SIFs_LfKv/view?usp=drive_link))
 
+## Clase 07 Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 02
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/303834f6-1d7d-4d63-9142-c70af043b5ae)
+### 7.1 Clase entidad Libro
+[video 1](https://drive.google.com/file/d/1FmZxn8_cwrdCC3Q_76BGAncze9ni7ZLe/view?usp=drive_link)
+### 7.2 Creación de la tabla libro en la base de datos
+[video 2](https://drive.google.com/file/d/1fmx8El7o2gCEhG91xfPsGRhL61Pirwxk/view?usp=drive_link)
+### 7.3 Capa de Datos -> JpaRepository
+[video 3](https://drive.google.com/file/d/1BrpWScHOcj_B6rqd12b2AUFIivrUFmkN/view?usp=drive_link)
+### 7.4 Capa de Servicio -> Esto es de buenas prácticas Parte 1 -> Interface ILibroServicio
+[video 4](https://drive.google.com/file/d/1t0YqvePNd-ZB14RHbad2OsE36BALjTFF/view?usp=drive_link)
+### Parte 2 -> Clase LibroServicio => implementación
+[video 5](https://drive.google.com/file/d/1_pcENs0vK9EK8rxj4cNPe5BU0G-T998I/view?usp=drive_link)
+### 7.5 Capa de Presentación -> Swing
+[video 6](https://drive.google.com/file/d/1WqQ2u-pmNvgt-LdE16SG-njab-H1mbtc/view?usp=drive_link)
+### 7.6 Constructor para la inyección de dependencias de Spring
+[video 7](https://drive.google.com/file/d/1mO2x0iZXAl4gkqFqkWcPACU7Cl_jdCj-/view?usp=drive_link)
 
 
 
