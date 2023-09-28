@@ -438,6 +438,25 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94200/mod_lesson/intro/node
 ### 6.3 Buenas prácticas en Node
 [video 3](https://drive.google.com/file/d/108udcczxU9IafN7l1PzBPohfjreyRwjE/view?usp=drive_link)
 
+## Clase 07 Herramientas de desarrollo y producción
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/b5e2b267-7fa4-40a1-b68d-47d661efcbf8)
+### Hoy vamos a avanzar en lo que son las herramientas que podemos usar en el desarrollo y en producción
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/e23c572f-a66e-41d1-a201-e3b2552148e3)
+### 7.1 Nodemon -> herramienta para el desarrollo
+[video 1 instalación](https://drive.google.com/file/d/18ct4Zq3XqQlLKJXGg9isfIbCLXAX_USa/view?usp=drive_link)
+[documentación](https://github.com/remy/nodemon#nodemon)
+### 7.2 Problemas con Window -> ejecución de nodemon
+[enlace](https://www.cdmon.com/es/blog/la-ejecucion-de-scripts-esta-deshabilitada-en-este-sistema-te-contamos-como-actuar)
+[video 2](https://drive.google.com/file/d/1MfbQLURym9zKnxvj6WDnCAN6DdIPLOm6/view?usp=drive_link)
+### 7.3 PM2 -> herramienta para producción
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/57357309-8ebe-4f42-979c-cfa454a6ea4b)
+[video 3](https://drive.google.com/file/d/13bw7gizXumCOOcJp_7iDBOZlbo4OsaV6/view?usp=drive_link)
+### 7.4 Ejecución de PM2 Parte -> 1
+[video 4](https://drive.google.com/file/d/10oSxO5vbFfcRPeSQiT7gZBO4hC-2A7KF/view?usp=drive_link)
+### Parte -> 2
+[video 5](https://drive.google.com/file/d/1YoDrVbhSaBAPfNvmbLK58fmAmo1DLk7e/view?usp=drive_link)
+
+
 
 
 
