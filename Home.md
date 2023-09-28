@@ -208,12 +208,27 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94228/mod_lesson/intro/Capt
 [video 11](https://drive.google.com/file/d/1Kj4P7nN_RA3Dlb_WYYDcalRuXDEp860t/view?usp=drive_link)
 [video 12](https://drive.google.com/file/d/1xGPnN86mgs-EEVEGmdjDwOZkXRiAd3TZ/view?usp=drive_link)
 
-
-
-
-
-
-
+## Clase 06 Proyecto con stack pern por Daniel Guerrero -> Parte 2
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/caef6fc6-0878-4b97-a0f6-ce0a2a2d637e)
+### Continuamos con lo que ya comenzamos en el proyecto con el Stack PERN, agradecemos a Daniel Guerrero por su aporte a la tecnicatura -> se recomienda que hagan este excelente trabajo para crecer en los conocimientos de diferentes tecnologías...
+### FUNCIONALIDADES CRUD 6.1 Conexión con la base de datos
+[video 1](https://drive.google.com/file/d/1y9HWJMrzZemqvPTxjqWj-2VXZYg11yz9/view?usp=drive_link)
+### 6.2 Comenzamos con la conexión de crearTareas -> Parte -> 1 Aseguramos que lo que viene del front o el cliente funcione...
+[video 2](https://drive.google.com/file/d/1SF3Tfm27wTjLD8rwCup774np01kaq4lh/view?usp=drive_link)
+### Parte -> 2 Se crea la base de datos y la tabla => se configura el archivo db.js
+[video 3](https://drive.google.com/file/d/1yQLSDQwk0RdnZmbcet941zw_WA1Dwp02/view?usp=drive_link)
+### Parte -> 3 Pruebas y manejo de errores
+[video 4](https://drive.google.com/file/d/195QaZPCVfMdu9pyjhKAqF7JE6WaQ_4-B/view?usp=drive_link)
+### Parte -> 4 Utilización de Returning => para que devuelva una respuesta
+[video 5](https://drive.google.com/file/d/1VzeouNNgl8Isp7gtSPaSKn8ExNdj60iW/view?usp=drive_link)
+### 6.3 Método para listarTareas -> en plural
+[Vídeo 6](https://drive.google.com/file/d/1l36iVoFIept8ahgrWizBg9J_3E8RYHIt/view?usp=drive_link)
+### 6.4 Método para obtener tarea -> listarTarea => ahora en singular
+[video 7](https://drive.google.com/file/d/15EAd-Jh5Z78DH3kOk8oVNtC4tN7A6nRG/view?usp=drive_link)
+### 6.5 Método eliminarTarea
+[video 8](https://drive.google.com/file/d/1ugijjy9d3q0BO-afLLtQ9hHJBTTsNp1s/view?usp=drive_link)
+### 6.6 Método actualizarTarea
+[video 9](https://drive.google.com/file/d/1Zg7hxW4RTtyjd3YaDUvqulVN8_t0CApW/view?usp=drive_link)
 
 
 
