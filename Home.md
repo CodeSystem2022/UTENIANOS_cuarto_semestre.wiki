@@ -394,6 +394,26 @@ Hoy comenzamos con un nuevo proyecto utilizando las tecnologías de SpringBoot y
 ### 7.6 Constructor para la inyección de dependencias de Spring
 [video 7](https://drive.google.com/file/d/1mO2x0iZXAl4gkqFqkWcPACU7Cl_jdCj-/view?usp=drive_link)
 
+## Clase 08 Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 03
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94189/mod_lesson/intro/1_35DRm_SSFTwVPBYM4V1D8Q.jpg
+### Continuamos avanzando con este proyecto en Java, con SpringBoot y Swing
+### 8.1 Continuamos con el constructor y el método iniciarForm
+[video 1](https://drive.google.com/file/d/1mBYTULb1ohkwaE4zrDuFSBK_vJ1ZiXLc/view?usp=drive_link)
+### 8.2 Terminando con el main Parte 1
+[video 2](https://drive.google.com/file/d/156RNSL2I4lipwrLZXRTqV3oBPUwyUF64/view?usp=drive_link)
+### Parte 2
+[video 3](https://drive.google.com/file/d/1eNTXTr8ALeAyy_KkQ00QzTTYgfLe08JI/view?usp=drive_link)
+### 8.3 Avanzamos con swing y la tabla -> JTable Parte 1
+[video 4](https://drive.google.com/file/d/1EcOrndSdHhxZQvreHTOQUYKRLUWWd91j/view?usp=drive_link)
+### Parte 2
+[video 5](https://drive.google.com/file/d/1HjxELEEmTKsd7ijJO_wCRf7qAQAUPwcn/view?usp=drive_link)
+### Parte 3
+[video 6](https://drive.google.com/file/d/1MKSOXNRkvpkRK4DMYu-EMMDovBw0B1Rx/view?usp=drive_link)
+### Parte 4
+[video 7](https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36247#:~:text=Teclear%20aqu%C3%AD%20para%20VER%20el%20video%207)
+
+
+
 
 
 
@@ -470,6 +490,8 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94200/mod_lesson/intro/node
 [video 4](https://drive.google.com/file/d/10oSxO5vbFfcRPeSQiT7gZBO4hC-2A7KF/view?usp=drive_link)
 ### Parte -> 2
 [video 5](https://drive.google.com/file/d/1YoDrVbhSaBAPfNvmbLK58fmAmo1DLk7e/view?usp=drive_link)
+
+
 
 
 
