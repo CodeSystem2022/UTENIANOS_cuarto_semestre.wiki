@@ -523,7 +523,23 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94200/mod_lesson/intro/node
 ### 7.4 Ejecución de PM2 Parte -> 1
 [video 4](https://drive.google.com/file/d/10oSxO5vbFfcRPeSQiT7gZBO4hC-2A7KF/view?usp=drive_link)
 ### Parte -> 2
-[video 5](https://drive.google.com/file/d/1YoDrVbhSaBAPfNvmbLK58fmAmo1DLk7e/view?usp=drive_
+[video 5](https://drive.google.com/file/d/1YoDrVbhSaBAPfNvmbLK58fmAmo1DLk7e/view?usp=drive__link)
+
+## Clase 08 callbacks -> Cómo gestionar algo asíncrono
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94202/mod_lesson/intro/nodejs-banner.png
+### Comenzamos creando una nueva carpeta 02-Fundementos_node y dentro creamos la carpeta async, luego el archivo -> callback.js
+### 8.1 Comencemos creando carpeta, archivo y código
+[video 1](https://drive.google.com/file/d/1--IGMokQJvGOHnA61zgmMGa9wX8i7sa7/view?usp=drive_link)
+### 8.2 Creamos asincronía con el setTimeout
+[video 2](https://drive.google.com/file/d/1KT9nxssR0Z_SHzXQfuHoPrJhblrGROTB/view?usp=drive_link)
+### 8.3 Generamos un callback
+[video 3](https://drive.google.com/file/d/1LRPqKnGpplfkoHFx0IMHQZlVV1g1wpWx/view?usp=drive_link)
+### 8.4 Hacemos cambios hacía un algoritmo más complejo
+[video 4](https://drive.google.com/file/d/1XEyyIHtqiCBd0mdhJA4JU1tiQT5qI4b7/view?usp=drive_link)
+### 8.5 Últimas pruebas -> aclaramos conceptos, variables compartidas y error
+[video 5](https://drive.google.com/file/d/1hCkP48m0lU8Y9TDfDzuEaI321ggA8Ej4/view?usp=drive_link)
+
+
 
 
 
