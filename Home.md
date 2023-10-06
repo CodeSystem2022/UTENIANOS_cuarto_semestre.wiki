@@ -114,6 +114,18 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94212/mod_lesson/intro/1637
 https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94213/mod_lesson/intro/Virtualizar-Windows-en-Mac-con-una-maquina-virtual-VirtualBox.jpg
 [video 8](https://drive.google.com/file/d/16XQ23ODcUWMoSurIxTDKUXNH_JYowPTf/view?usp=drive_link)
 
+## Clase 07 Proyecto en Python -> será para analizar el código
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/53ca43f4-5d2d-4a9a-8445-cae7550b11ad)
+### 7.1 Proyecto en Python by Virginia Castellano -> Presentación
+[video 1](https://drive.google.com/file/d/18v_nFIWM4q8ImQKWvquUsrLxpM8pvAM9/view?usp=drive_link)
+### 7.2 Abriendo un poco el código y explicando lo que sucede
+[video 2](https://drive.google.com/file/d/1iT-MjxoyVC6gOk7eRG39NfPnLtifH9Vo/view?usp=drive_link)
+### Al ver este repositorio a través del enlace que ahora les dejo, analicen profundamente todo lo que se logró y al nivel que se logró, tengan en cuenta cada librería, cada herramienta, cada tecnología, de este proyecto algo útil podemos obtener ante alguna demanda laboral.
+
+Gracias [Virginia Castellano](https://github.com/virginiacastellano)
+[acceso al repositorio](https://github.com/virginiacastellano/Ecommerce)
+
+
 
 
 
@@ -489,11 +501,8 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94200/mod_lesson/intro/node
 ### 7.4 Ejecución de PM2 Parte -> 1
 [video 4](https://drive.google.com/file/d/10oSxO5vbFfcRPeSQiT7gZBO4hC-2A7KF/view?usp=drive_link)
 ### Parte -> 2
-[video 5](https://drive.google.com/file/d/1YoDrVbhSaBAPfNvmbLK58fmAmo1DLk7e/view?usp=drive_link)
+[video 5](https://drive.google.com/file/d/1YoDrVbhSaBAPfNvmbLK58fmAmo1DLk7e/view?usp=drive_
 
-## Clase 08 callbacks -> Cómo gestionar algo asíncrono
-![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/5138bea7-92d7-4077-94ad-5eb1a5d927dc)
-### 8.1 Comencemos creando carpeta, archivo y código
 
 
 
