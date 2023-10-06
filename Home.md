@@ -242,8 +242,30 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94228/mod_lesson/intro/Capt
 ### 6.6 Método actualizarTarea
 [video 9](https://drive.google.com/file/d/1Zg7hxW4RTtyjd3YaDUvqulVN8_t0CApW/view?usp=drive_link)
 
-
-
+## Clase 07 Proyecto con stack pern por Daniel Guerrero -> Parte 3
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/5e546509-2ce3-45c5-b32a-862f64e926df)
+### 7.1 Registro -> Archivo auth.routes.js => signup Parte 1 -> Configurando signup
+[video 1](https://drive.google.com/file/d/14QeSMgKaJ-VzEeg_B8j6N7CmkeJ_A_TQ/view?usp=drive_link)
+### Parte 2 -> Probando y testeando
+[video 2](https://drive.google.com/file/d/1gEgTLC8dLuahkEuM8edPFoyogtrssQnr/view?usp=drive_link)
+### Parte 3 -> Reparando errores
+[video 3](https://drive.google.com/file/d/1oWKxBrG8Gl4HR0QfVaeNLWUHiDaRr4ms/view?usp=drive_link)
+### 7.2 Utilización de bcrypt para proteger el password 
+[video 4](https://drive.google.com/file/d/1zzBuNKU2OI11xIL8y_oxYrYE2bep5UqM/view?usp=drive_link)Instalar -> npm i bcrypt
+### 7.3 Creación del token -> conectando con el frontend Parte 1
+[video 5](https://drive.google.com/file/d/17s9RX6WLeycAIgBzWTpudzRry8y1W0Wf/view?usp=drive_link)
+### Parte 2
+[video 6](https://drive.google.com/file/d/12rQ60Ouj0C3IaNr2xLTQS0VWgw7n-GLQ/view?usp=drive_link)
+### 7.4 Cookies -> Guardar el token en una cookie
+[video 7](https://drive.google.com/file/d/1fbjUT7mo1FLTuR3MSrduEDNs3th1uzEe/view?usp=drive_link)
+### 7.5 Creación de un middleware -> auth.middleware.js Parte 1
+[video 8](https://drive.google.com/file/d/19j4URUl9SNOXLyz8nCKH0CeXmYDomYxq/view?usp=drive_link)
+### Parte 2
+[video 9](https://drive.google.com/file/d/16HVikNjMoD_RqaaPBE4bLEWJFa09a7Or/view?usp=drive_link)
+### Parte 3
+[video 10](Parte 3)
+### Parte 4
+[video 11](https://drive.google.com/file/d/1nLwXsa2ucF-2WiFiZuZfZweDlBvUsr9I/view?usp=drive_link)
 
 
 
