@@ -4,29 +4,29 @@ Welcome to the UTENIANOS_cuarto_semestre wiki!
 # **LABORATORIO IV**
 
 # Python
-### Clase 01 Laboratorio con Python
-  #### 1.0 Dato importante sobre Visual Studio Code por Tamara Piccini
+## Clase 01 Laboratorio con Python
+  ### 1.0 Dato importante sobre Visual Studio Code por Tamara Piccini
   [Video Visual Studio Code ](https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94092/mod_lesson/intro/VSC%20Extensions%20Server%20%20Share.mp4)
-  #### 1.1 Comenzamos con el laboratorio de usuario: como tarea se debe crear el UML
+  ### 1.1 Comenzamos con el laboratorio de usuario: como tarea se debe crear el UML
   ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/2dd42b0f-e5ea-4a63-9164-dce86fecf04f)
   [video 1 ](https://drive.google.com/file/d/1-cVysuksfoL50bc_rqZxGYbhTg0ea0vJ/view?usp=drive_link)
-  #### 1.2 Comenzamos a cargar la base de datos -> continuamos con postgresql
+  ### 1.2 Comenzamos a cargar la base de datos -> continuamos con postgresql
   ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/9ac861fe-0217-450e-83e4-9c724d7c9f99)
   ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/00b8b825-c0bb-462c-97d7-6279adf7253b)
   [video 2](https://drive.google.com/file/d/1-E9DQ7xrN1vjk4PlCE6_YYuNQlWcVK0L/view?usp=drive_link)
-  #### 1.3 Vamos a avanzar con la clase entidad Usuario
+  ### 1.3 Vamos a avanzar con la clase entidad Usuario
   [video 3](https://drive.google.com/file/d/1BD1PqDA0TV0H9D13KRwcCVOpClE9prji/view?usp=drive_link)
-  #### 1.4 Comenzamos con la Clase de UsuarioDAO
+  ### 1.4 Comenzamos con la Clase de UsuarioDAO
   [video 4](https://drive.google.com/file/d/1lDv_tW3s2UPzhT6w99E20d15BYgDXo7N/view?usp=drive_link)
   [video 5](https://drive.google.com/file/d/1RcfOxogqHQdTfqiu8qSemXMulyQdiBc2/view?usp=drive_link)
-  #### 1.5 Comenzamos las pruebas de la Clase UsuarioDAO y menu_app_usuario
+  ### 1.5 Comenzamos las pruebas de la Clase UsuarioDAO y menu_app_usuario
   [video 6](https://drive.google.com/file/d/1b2VmnrjeSsIRzWQQkOczITjJYSKFqZD0/view?usp=drive_link)
-  #### 1.6 Comenzamos a generar las diferentes opciones en menu_app_usuario
+  ### 1.6 Comenzamos a generar las diferentes opciones en menu_app_usuario
   [video 7](https://drive.google.com/file/d/1fo83Tq3IVaJ_c_-pQGHgPKQMNflSd3y-/view?usp=drive_link)
   [video 8](https://drive.google.com/file/d/1EN0ilUDkICjTquF8ABXTZX8by8jdUnPT/view?usp=drive_link)
   [video 9](https://drive.google.com/file/d/1ceL-VGphZGZ0SaFbpXmUgnn3MHBKy5Eh/view?usp=drive_link)
   [video 10](https://drive.google.com/file/d/1YEa_p0aop3PCSNkBuiQ0YU4mCbDrdIkv/view?usp=drive_link)
-  #### 1.7 Prueba final
+  ### 1.7 Prueba final
   Para todos los que no quieren parar de crecer, les comparto cursos dictados desde la escuela de EDteam, todos son gratuitos, aquí esta el enlace:
   ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/eebbea82-9ad5-4ae2-984c-125404ccbebb)
   [Curso EDTeam](https://ed.team/blog/que-puedes-estudiar-completamente-gratis-en-edteam-incluye-certificado? 
@@ -559,13 +559,66 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94202/mod_lesson/intro/node
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/8a08d16e-4efe-404d-9678-cc1aaa4575bf)
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/54c1cfcd-c227-4330-8151-a800b2582e2a)
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/211507af-974e-43a4-bdf8-78ffb2d6f32c)
+## Diseño Clase 02
+### Comenzamos con algunas bases de lo que es el diseño...
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/0809ae47-7837-4944-8eee-a327b299d9df)
+### 2.1 El proceso creativo, diseño UX
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/86cdf49b-699d-4191-8b3d-7fe0a5d59d88)
+### Ahora vamos viendo diferentes imágenes usadas en los videos, este es el diagrama de flujo
+[video 1](https://drive.google.com/file/d/1W15jkLMCRyHi80qDBXsCxykj9RDfLV6-/view?usp=drive_link)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/bda907b0-6dff-4369-9da0-ad0020e3ce5e)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/bdc72341-c2cd-4cc7-9569-fdac80fdbc2a)
+### 2.2 Continuamos con los wireframes
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/fc1a7123-3a83-40c6-8f70-00654921a3af)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/45d0d1cd-415b-4628-836b-e7df29868377)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/46127000-873a-41b0-8488-1a6f99725c64)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/0abc3c0f-827f-4ece-9455-d9d1e41188ac)
+[video 2](https://drive.google.com/file/d/1xgzOojcE91PE7Q0_xNIYXGxb2ujWxIyI/view?usp=drive_link)
+### 2.3 Definición de diseño UI -> Diseño de interfaz del usuario
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/d0d9ebf9-b26e-4a06-b070-d82e59199e57)
+### Prestar atención a lo que llamamos MoodBoard
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/c5efdb18-2e73-4589-afc1-3659e2248d00)
+[video 3](https://drive.google.com/file/d/1XbUszg-XMkkjKAhx5yOcmWFe6aVRM4n7/view?usp=drive_link)
+### 2.4 Comenzamos con la teoría del color
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/c831e61c-69b2-4542-bee2-454321c4029d)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/be26817e-14aa-407d-a115-5e7f1ab3e131)
+[video 4](https://drive.google.com/file/d/1QNf85kNUFU7M_U6BA3nwohZRVPYpI58C/view?usp=drive_link)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/945668f5-4265-4cff-82ef-b46fdcf04561)
+### 2.5 Continuamos con la teoría del color, aquí los RGB
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/45e6b640-6f61-41cd-bd91-895c30c7a152)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/0a4ea05b-a5de-43b4-bf57-b3406237fdcf)
+### Ahora veamos lo que es una paleta de colores
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/29a28320-2a21-4f42-aeef-28be2e9005c3)
+[video 5](https://drive.google.com/file/d/1lRN1_f_f8n-7JOs_fkm_Bm-TYshZOZLJ/view?usp=drive_link)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/7036422c-8e0b-4de4-bfb4-a610deb883ce)
+[video 6](https://drive.google.com/file/d/1phqe45Y6IPaQvcND8VO8OAPCH26uNDsL/view?usp=drive_link)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/a0725e7b-c905-4905-bce5-210c77d6f1ca)
 
-
-
-
-
-
-
+## Diseño Clase 03
+### Comenzamos con algunas bases de lo que es el diseño...
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/720b0634-98b8-4a77-ac21-69ff70480f2e)
+### 3.1 Tipografía
+[video 1](https://drive.google.com/file/d/1mtBdb5J97jAiZbf8NJJeUu6o0ZlQ5ubV/view?usp=drive_link)
+### 3.2 Grillas y Layout
+[video 2](https://drive.google.com/file/d/1ebq7lGq3XEtvaPxo7ktr8kC5rXIoy9i1/view?usp=drive_link)
+### 3.3 Style Guide
+[video 3](https://drive.google.com/file/d/1zkk0pKLp9TM0cJQtXMZdNP6wdttrS-fu/view?usp=drive_link)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/af6507cf-c906-4933-953e-3834fcacc378)
+### 3.4 Themes
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/c3426d05-d4a7-4260-8306-548416e8b97c)
+[video 4](https://drive.google.com/file/d/1iNGBYzPmnV2wCx27GdBpIzjANLQkkbea/view?usp=drive_link)
+### 3.5 Imágenes web
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/3b099266-ee61-451b-a749-894e6893b6ce)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/b9c66767-edd1-49ab-8126-cc496d1dbaaf)
+[video 5](https://drive.google.com/file/d/1olqSj01b07sV6QOZQt8se7JTPvq7WJN9/view?usp=drive_link)
+### 3.6 Gráficos en movimiento para la web
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/582d2993-667a-4b69-8567-fb06b36f068a)
+[video 6](https://drive.google.com/file/d/1TVL3S57mldmaUj9FwArNZQx3Noh0B8UF/view?usp=drive_link)
+### 3.7 Repaso resumido del diseño
+[video 7](https://drive.google.com/file/d/1QqC1lBqrEjS12BJjhiCjj2oVk5-orkGq/view?usp=drive_link)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/7a0ec408-27ec-4681-bbee-0bea41d046ae)
+### 3.8 Aquí está el enlace a Miro, dónde están todas las anotaciones
+[ANOTACIONES](https://miro.com/jointheteam/)
 
 
 
