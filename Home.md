@@ -540,6 +540,29 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94202/mod_lesson/intro/node
 [video 5](https://drive.google.com/file/d/1hCkP48m0lU8Y9TDfDzuEaI321ggA8Ej4/view?usp=drive_link)
 
 
+## DISEÑO PARA DESARROLLADORES
+### Diseño Clase 01
+1.1 El proceso creativo
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/80ca577e-53a3-489c-b04a-10ff5d6caa85)
+[video 1](https://drive.google.com/file/d/1KvwofJORtXPXyPt_jpJVJsfmWFLQQqv1/view?usp=drive_link)
+### 1.2 Seis conceptos básicos de la composición en diseño
+[video 2](https://drive.google.com/file/d/18cOEBui9FT6Yv_n4FDYmvlC7Cf-XBQVJ/view?usp=drive_link)
+### 1.3 Responsive Desing -> DISEÑO RESPONSIVO
+[video 3](https://drive.google.com/file/d/1phGeofaNF_vSoU7cxF7lB_NnFSNflGAA/view?usp=drive_link)
+### 1.4 DIFERENTES METODOLOGÍAS
+[video 4](https://drive.google.com/file/d/1fCjEGelJIlXY9UuIFCt0F9CPwE-xdIBB/view?usp=drive_link)
+### 1.5 TIPS PARA LA ACCESIBILIDAD Y DISEÑO
+[video 5](https://drive.google.com/file/d/1xCcSYK6UjZeXhNB7MQbz7iN0w1RVJ37g/view?usp=drive_link)
+### 1.6 BRIEF Y REQUERIMIENTOS TÉCNICOS
+[video 6](https://drive.google.com/file/d/10x9dysNK9yfFA5WBOkgRgFnOem0GF1qZ/view?usp=drive_link)
+### Deben estudiar para el cuestionario final
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/8a08d16e-4efe-404d-9678-cc1aaa4575bf)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/54c1cfcd-c227-4330-8151-a800b2582e2a)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/211507af-974e-43a4-bdf8-78ffb2d6f32c)
+
+
+
+
 
 
 
