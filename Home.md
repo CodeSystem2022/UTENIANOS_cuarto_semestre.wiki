@@ -488,12 +488,26 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94189/mod_lesson/intro/1_35
 ### Parte 3
 [video 6](https://drive.google.com/file/d/1j_IegoC109jUTH3x7oifMpc7khr2L0C3/view?usp=drive_link)
 
-
-
-
-
-
-
+## Clase 10 Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 05
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/f6f33bfc-f121-466a-bedc-0fe360b1a864)
+### Hoy terminamos el proyecto de Tienda de Libros -> Modificar Libro carga de registros en las cajas de texto 10.1 Comenzamos a trabajar con el botón -> Modificar Parte 1 -> Acción al seleccionar la tabla
+[video 1](https://drive.google.com/file/d/1gw4YxqANkx3dlihJP0MeYSw7J1HjMcIV/view?usp=drive_link)
+### Parte 2 -> Creamos el campo para el idLibro
+[video 2](https://drive.google.com/file/d/1MsURGncMxAZQryGBGy1yN9A8paPIlUx0/view?usp=drive_link)
+### Parte 3 -> Continuamos con la carga del libro seleccionado
+[video 3](https://drive.google.com/file/d/1-tNZ3fJ6yaJe5FTuMgIp5eXXIRztxrIQ/view?usp=drive_link)
+### Parte 4 -> Acción con el botón Modificar
+[video 4](Teclear aquí para VER el video 4)
+### Parte 5 -> Terminando con el botón Modificar
+[video 5](https://drive.google.com/file/d/1pHU6SHUS9eaKvaR-FpGFjAcGkHC5Kqjl/view?usp=drive_link)
+### 10.2 Eliminar Libro -> Botón eliminar
+[video 6](https://drive.google.com/file/d/1LbGocgSla1-oHvaokjUDwSz3eGpnw7Pw/view?usp=drive_link)
+### 10.3 Pruebas con la aplicación terminada Parte 1 -> Pruebas y sugerencias de configuración
+[video 7](https://drive.google.com/file/d/1VRw7hthVwNRfb3jfy9MvNUfjVbsg3IOb/view?usp=drive_link)
+### Parte 2 -> Desactivamos la edición desde la tabla
+[video 8](https://drive.google.com/file/d/1iSINYkgR3C8_U6Lgo1_85xjAYLEW99hC/view?usp=drive_link)
+### Parte 3 -> Desactivar la selección múltiple de registros en la tabla
+[video 9](https://drive.google.com/file/d/1Wt7_WDhU6BRymavRENcLqo-2EIAhoRCe/view?usp=drive_link)
 
 
 
