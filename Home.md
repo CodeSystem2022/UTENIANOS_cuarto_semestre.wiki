@@ -124,7 +124,21 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94213/mod_lesson/intro/Virt
 
 Gracias [Virginia Castellano](https://github.com/virginiacastellano)
 [acceso al repositorio](https://github.com/virginiacastellano/Ecommerce)
-
+## Clase 08 Python en Entorno Profesional -> Parte 1
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/cefba8b2-a340-42ff-9234-e38819850c3d)
+### 8.1 Vamos a entrar en los diferentes enlaces -> leer la información e installar
+[video 1](https://drive.google.com/file/d/16hxJZ0K_eba6dICRrgV3ECq1E0zq-4Xp/view?usp=drive_link)
+### Se debe instalar la terminal de Linux en Windows
+[Activar linux en window 10](https://www.neoguias.com/activar-terminal-linux-windows-10/)
+### Aquí está la guía de instalación en windows desde Microsoft
+[Microsof](https://learn.microsoft.com/es-mx/windows/wsl/install-manual#step-4---download-the-linux-kernel-update-package)
+### Introducción a WSL -> lectura y guía de instalación subsistema windows
+[WSL](https://www.softzone.es/windows/como-se-hace/subsistema-windows-linux/)
+### Lista de reproducción desde YouTube de como seguir los pasos de instalación:
+[video 2](https://youtu.be/kyj-GbNkpIE?list=PLn5IkU1ZhgiY97pZRRTXm5VIz9sYXxlsR)
+### Otro video desde YouTube por si quedan dudas, errores -> aunque trata de la instalación de Docker tiene una buena guía de la instalación de wsl 2
+[video 3](https://youtu.be/_et7H0EQ8fY)
+### El objetivo es que les quede funcionando la terminal de wls, Linux en windows, estas son las instalaciones requeridas para todos los que tienen windows 10, no otro. También encontrarán guía para macOS y los que tienen Linux, son los que mejor están ante esta situación, están listos para empezar.
 
 
 
