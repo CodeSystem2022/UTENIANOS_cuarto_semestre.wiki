@@ -619,6 +619,21 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94202/mod_lesson/intro/node
 [video 5](https://drive.google.com/file/d/1Bs0Le4wvFDhgth3LtGHTWzDLJf-U_nRi/view?usp=drive_link)
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/591eb2c5-95d9-4d11-96f5-f4aa1d41cd37)
 
+## Clase 10 Promises -> resolve reject
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/0fc9c51f-cd03-48be-8b61-fd7048951e6e)
+### Ahora vamos a hablar de Promesas en Node, recuerden que es en el lenguaje de JavaScript  10.1 Introducción a las promesas -> al final estará el video del canal HolaMundo
+[video 1](https://drive.google.com/file/d/1OB5FFUBb8r3MG8-IJquZIiO2c9onfO43/view?usp=drive_link)
+### 10.2 Aplicando Promise en la función hola -> debajo pongo el enlace a ES6
+[video 2](https://drive.google.com/file/d/1hd5LxH3OUZoWlwY8NGd6SNLNdIw-3Nqp/view?usp=drive_link)
+[ES6-Explicación](https://platzi.com/blog/ecmascript-nueva-sintaxis/)
+### 10.3 Aplicando Promise en la función adios
+[video 3](https://drive.google.com/file/d/1kb2cq-EFuOkowFWQWDu6K3rmSNPVGZLW/view?usp=drive_link)
+### 10.4 Aplicando Promise en la función hablar
+[video 4](https://drive.google.com/file/d/1UFAXOA2oOLzBnnelNRSXbwE85H-EmszC/view?usp=drive_link)
+### 10.5 Utilizamos reject con el .catch
+[video 5](https://drive.google.com/file/d/16_2docaoNI4rfwXUyguMd-JPJvMTzu5M/view?usp=drive_link)
+[video 6](https://youtu.be/5XyzLfPBpZs)
+
 
 ## DISEÑO PARA DESARROLLADORES
 ### Diseño Clase 01
