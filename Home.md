@@ -511,7 +511,7 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94189/mod_lesson/intro/1_35
 
 
 
-## Node
+## Node js
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/e952e8dc-90f7-47a2-bae7-b1d9523ccf03)
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/a4737e40-042e-4c4b-bf22-b947108f3113)
 
@@ -597,6 +597,27 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94202/mod_lesson/intro/node
 [video 4](https://drive.google.com/file/d/1XEyyIHtqiCBd0mdhJA4JU1tiQT5qI4b7/view?usp=drive_link)
 ### 8.5 Últimas pruebas -> aclaramos conceptos, variables compartidas y error
 [video 5](https://drive.google.com/file/d/1hCkP48m0lU8Y9TDfDzuEaI321ggA8Ej4/view?usp=drive_link)
+
+## Clase 09 Callback Hell -> factorizar o sufrir
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/e4175bc0-eba9-41c7-83dc-66aacb2399e2)
+### Continuamos hoy con Node y sus cosas interesantes, tenemos para avanzar en lo que se llama callback hell
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/90b02f84-c2f1-44c1-9c25-e21bd86ef87f)
+### 9.1 Introducción al callback hell -> ir al infierno
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/6bb15737-7b83-42ea-9164-1178a2cfde08)
+[video 1](https://drive.google.com/file/d/17iWqwCAl6vMLCfXXOg0I7YZWayWiIoHr/view?usp=drive_link)
+### 9.2 Presentamos un callback hell real
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/b4439fbc-1a90-477d-8fc0-0247f7cf47f3)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/14c17a71-e455-4c47-95bc-6dabe30d7e48)
+[video 2](https://drive.google.com/file/d/1p7WAuRy5zD3xRG_SzIs-NSb1QhH84GTe/view?usp=drive_link)
+### 9.3 Ahora veremos -> Como solucionar un callback hell
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/f4eede22-1092-46c1-be0b-767188fc48d4)
+### Parte 1 -> Creamos una nueva función
+[video 3](https://drive.google.com/file/d/1uSywWL83_NpP-tJ2hwh5pF8pweap61h7/view?usp=drive_link)
+### Parte 2 -> Acudimos a la recursividad
+[video 4](https://drive.google.com/file/d/1oBMBJxXMMIwYediA0pZVgWtmBShMgyhY/view?usp=drive_link)
+### Parte 3 -> llamamos a la función y hacemos la prueba
+[video 5](https://drive.google.com/file/d/1Bs0Le4wvFDhgth3LtGHTWzDLJf-U_nRi/view?usp=drive_link)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/591eb2c5-95d9-4d11-96f5-f4aa1d41cd37)
 
 
 ## DISEÑO PARA DESARROLLADORES
