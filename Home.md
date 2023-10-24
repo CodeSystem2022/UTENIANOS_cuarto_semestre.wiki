@@ -1,5 +1,5 @@
 # Welcome to the UTENIANOS_cuarto_semestre wiki!
-# Desde el equipo Utenianos se crea la wiki con el objetivo de mostrar el marco teórico para el desarrollo de  los lenguajes Python, Javascript ,Java y Node. Cómo así también diseño para desarrolladores. 
+# Desde el equipo Utenianos se crea la wiki con el objetivo de mostrar el marco teórico para el desarrollo de  los lenguajes Python, Javascript ,Java y entorno de NodeJs. Cómo así también diseño para desarrolladores. 
 ## Las actividades de la Tecnicatura Superior en Programación, en las cátedras de Laboratorio IV y Metodología de Sistemas 2023 están a cargo del Profesor Ariel Betancoud. 
 # **LABORATORIO IV**
 
@@ -167,20 +167,12 @@ Gracias [Virginia Castellano](https://github.com/virginiacastellano)
 ### Paso 7 -> eval `ssh-agent -s`  ingresamos este comando press enter
 ### Paso 8 -> ssh-add ~/.ssh/id_ed25519  ingresamos este comando press enter
 ### Paso 9 -> nos pide el password de nuevo => debemos ingresarlo luego enter
-
-Paso 10 -> cat ~/.ssh/id_ed25519.pub   ingresar ahora este comando press enter
-
-Paso 11 -> copy and paste en github.perfil Settings => SSH and GPG Keys 
-
-Paso 12 -> New SSH key
-
-Paso 13 -> Colocar un título
-
-Paso 14 -> Pegar el código que obtuvimos desde la terminal en ubuntu => create
-
-Paso 15 -> ahora hacemos un git push origin master o main => elegir una de las dos
-
-Si elegiste master y era main va a crear la rama master o viceversa.
+### Paso 10 -> cat ~/.ssh/id_ed25519.pub   ingresar ahora este comando press enter
+### Paso 11 -> copy and paste en github.perfil Settings => SSH and GPG Keys 
+### Paso 12 -> New SSH key
+### Paso 13 -> Colocar un título
+### Paso 14 -> Pegar el código que obtuvimos desde la terminal en ubuntu => create
+### Paso 15 -> ahora hacemos un git push origin master o main => elegir una de las dos .Si elegiste master y era main va a crear la rama master o viceversa.
 
 
 
@@ -331,6 +323,50 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94228/mod_lesson/intro/Capt
 [video 5](https://drive.google.com/file/d/1BnIcvQlNiAvGRZrP9GKUf_ScwfQ2hKs7/view?usp=drive_link)
 ### Parte -> 2
 [video 6](https://drive.google.com/file/d/1sw-rHQ59doNMEWQ8SWULcXLkLJDrm9yS/view?usp=drive_link)
+
+## Clase 09 Proyecto con stack pern por Daniel Guerrero -> Parte 5
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/761c2824-4484-4fd5-8c0c-2b4989451200)
+### 9.1 Terminando con el backend
+### Parte 1 -> Post de Registro 
+[video 1](https://drive.google.com/file/d/1WBvHlOIqss38z4XFom1o25pc-iiq6qiY/view?usp=share_link)
+### Parte 2 -> Formulario Login  
+[video 2](https://drive.google.com/file/d/1ixWhgUBqo1y521_JFm2lsoqK52Ftgqs4/view?usp=share_link)
+### Parte 3 -> Post Login y Context
+[video 3](https://drive.google.com/file/d/1C7R8VJQB7T2jV2QE448dxLyFzqxCnt5d/view?usp=share_link)
+### Parte 4 -> Mejora de Login y Registro    
+[video 4](https://drive.google.com/file/d/1bYF7sJdbCx0uc4xE4i_eS8rgXKudve9O/view?usp=share_link)
+### Parte 5 -> Back end Errors 
+[video 5](https://drive.google.com/file/d/1OPM9Sog_cJJKvsOCd8gDKD_5jHauuiBb/view?usp=share_link)  
+### 9.2 Vamos ahora con el frontend
+### Parte 1 -> Front end Errors   
+[video 6](https://drive.google.com/file/d/1TXSqY7qSL_4kbI0G3Ue_uatg7svr-LGO/view?usp=share_link)
+### Parte 2 -> Navbar 
+[video 7](https://drive.google.com/file/d/1OJFTJjIejwhe5x1mG3cQX6QybkNTH169/view?usp=share_link)
+### Parte 3 -> Protected Routes
+[video 8](https://drive.google.com/file/d/14CUNGEh7mzIHG-hSQwCAlyBkrImIwKIf/view?usp=share_link)
+### Parte 4 -> Formulario de Tareas       
+[video 9](https://drive.google.com/file/d/1zBUkfWhLCXREP-_c4yN-6p1NjgDpyTmd/view?usp=share_link)
+### Parte 5 -> Listar, Componente y Eliminar tarea   
+[video 10](https://drive.google.com/file/d/1Oy1qABxIdh9Hg_LmxK0ISxrrgQrD9bCf/view?usp=share_link)
+### 9.3 Continuamos ya para terminar
+### Parte 1 -> Tareas Contexts 
+[video 11](https://drive.google.com/file/d/1bneK9SuouFatA-e3Lrowfqc1-De6XNHy/view?usp=share_link) 
+### Parte 2 -> Editar tareas   
+[video 12](https://drive.google.com/file/d/17AGvR2ZQQtziNqSrCY8GtsbzS7wUpqg0/view?usp=share_link)
+### Parte 3 -> Actualizar tareas    
+[video 13](https://drive.google.com/file/d/1bopMz5X2i-EhOFuSbirbKF0WGcQg7JjA/view?usp=share_link)
+### 9.4 Experiencia de usuario
+### Parte -> 1    
+[video 14](https://drive.google.com/file/d/1YhCAYcVXxH2TQVIVCaU3fD-MNTRB1Pm7/view?usp=share_link)
+### Parte -> 2   
+[video 15](https://drive.google.com/file/d/1Iqg-gAnBF7eGTu-K6Fi3vyn-bOiVXZ0d/view?usp=share_link)
+### 9.5 Preparación para producción
+[video 16](https://drive.google.com/file/d/1Fq_ZnaczP7wC7VSbKOyIqNjmBaSQLx8r/view?usp=share_link)
+### 9.6 Deploy con Railway y Fin del Proyecto
+[video 17](https://drive.google.com/file/d/1FVR0ScNvCW0pSIplshAa2nb-B_rEQKJd/view?usp=share_link)
+[Repositorio](https://github.com/DanielGuerrero03/Proyecto-PERN)
+
+
 
 
 ## Diseño para desarrolladores
