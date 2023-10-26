@@ -581,6 +581,21 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94189/mod_lesson/intro/1_35
 ### Parte 3 -> Desactivar la selección múltiple de registros en la tabla
 [video 9](https://drive.google.com/file/d/1Wt7_WDhU6BRymavRENcLqo-2EIAhoRCe/view?usp=drive_link)
 
+## Clase 11 Clase 11 Proyecto Matías Carballo Parte 1 
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/6ac6309a-5caa-46cc-bcfd-8dc0ef2270d1)
+[video 1](11.1 Introducción y presentación del proyecto)
+### 11.2 Explicación del archivo porm.xml
+[video 2](https://drive.google.com/file/d/1v2OnpFSJWAhPz479Epr-N4k0HP1bHuFb/view?usp=drive_link)
+### 11.3 Explicación del archivo application.yml con variables de entorno
+[video 3](https://drive.google.com/file/d/1X1GCed6CMSge1AY1zjLfNAKlzM7gZen0/view?usp=drive_link)
+### 11.4 Explicación Patrones de Diseño utilizados
+[video 4](https://drive.google.com/file/d/1C4c82XA1ff3Z8yozAXJUabtfPpaEuuh5/view?usp=drive_link)
+### 11.5 Explicación del Repository
+[video 5](https://drive.google.com/file/d/1BfDYKsfQFWBbBxtuEiTKaxfHqBdfYFUf/view?usp=drive_link)
+[Repositorio](https://github.com/lokywolf2295/ToDo_Front_-_API.git)
+### Es importante que sepan: en el repositorio está el README donde están hechas algunas explicaciones más para guiarnos en la construcción de esta aplicación
+[Lectura recomendada de hoy](https://ed.team/blog/servidores-vs-serverless-cual-es-la-mejor-opcion?utm_source=brevo&utm_campaign=%20Newsletter%20151%20%20servidores%20vs%20serverless&utm_medium=email)
+
 
 
 ## Node js
