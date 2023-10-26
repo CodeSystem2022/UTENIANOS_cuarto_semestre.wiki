@@ -721,6 +721,18 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94202/mod_lesson/intro/node
 [video 5](https://drive.google.com/file/d/16_2docaoNI4rfwXUyguMd-JPJvMTzu5M/view?usp=drive_link)
 [video 6](https://youtu.be/5XyzLfPBpZs)
 
+## Clase 11 async await
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/c2e4de6b-7e2e-4f49-b57d-6b6195c1c8aa)
+### Vamos a avanzar ahora con async/await en el lenguaje de JavaScript utilizando Node... 11.1 Introducción con la teoría de async/await
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/dd479ca1-02b9-440e-babf-a799f0330778)
+[video 1](https://drive.google.com/file/d/1pPwkw75lA4ms_Y1miysZoGWsiMB0Ft2U/view?usp=share_link)
+### 11.2 Creamos el archivo -> asyncAwait.js y comenzamos a trabajar aplicando teoría
+[video 2](https://drive.google.com/file/d/1lkyFtR_QoiRKlB2tp47ZoyBMmBquLssN/view?usp=share_link)
+### 11.3 Vamos avanzando en las pruebas de asincronía
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/b71a724e-36a6-4ce0-8909-ed6fb94fa031)
+[video 3](https://drive.google.com/file/d/1Q1RyrsK5UOzM2galfmchqA6r_CEAXWtN/view?usp=share_link)
+### 11.4 Definimos los resultados con async/await
+[video 4](https://drive.google.com/file/d/1kiuRZ7XSX06qS8KkAEBmp0muSqLF2bjo/view?usp=share_link)
 
 ## DISEÑO PARA DESARROLLADORES
 ### Diseño Clase 01
