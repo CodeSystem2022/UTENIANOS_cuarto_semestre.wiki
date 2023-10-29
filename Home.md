@@ -29,11 +29,10 @@
   ### 1.7 Prueba final
   Para todos los que no quieren parar de crecer, les comparto cursos dictados desde la escuela de EDteam, todos son gratuitos, aquí esta el enlace:
   ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/eebbea82-9ad5-4ae2-984c-125404ccbebb)
-  [Curso EDTeam](https://ed.team/blog/que-puedes-estudiar-completamente-gratis-en-edteam-incluye-certificado? 
-  utm_source=brevo&utm_campaign=%20Newsletter%20104%20%20cursos%20gratis%20en%20EDteam%20%20no%20premium&utm_medium=email)
+[CURSO EDTEAM](https://ed.team/blog/que-puedes-estudiar-completamente-gratis-en-edteam-incluye-certificado?utm_source=brevo&utm_campaign=%20Newsletter%20104%20%20cursos%20gratis%20en%20EDteam%20%20no%20premium&utm_medium=email)
 ### Clase 02 Profundizando en Python con Sistemas Numéricos -> Parte 1
 ## 2.1 Comenzamos con -> Decimal, Binario, Octal y Hexadecimal
-https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94209/mod_lesson/intro/Sis%20num.png
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/13faefb2-d788-41ea-adb3-702f64874f89)
 [video 1](https://drive.google.com/file/d/1HyXjH03rdgSrerxmeqWlkm1HjtlUNC1M/view?usp=drive_link)
 ## 2.2 Seguimos con -> Decimal, Binario, Octal y Hexadecimal Ahora con int('valor', base)
 [video 2](https://drive.google.com/file/d/1Vzw_q7x2qDp7Nf2yfDnyhK-1TM8cs2a0/view?usp=drive_link)
@@ -43,16 +42,17 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94209/mod_lesson/intro/Sis%
 ## 2.4 Exponencial negativo y positivo
 [video 5](https://drive.google.com/file/d/1z9q5uL7L3MelHxh9CNaIqO9uZJEj3Xiu/view?usp=drive_link)
 ## 2.5 Valor Infinito Positivo y negativo
-https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94209/mod_lesson/intro/descarga.png?time=1693246099874
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/92a95bb4-bba6-470a-b00d-49579f73024f)
 [video 6](https://drive.google.com/file/d/1zpei-fuIV3KnCrxVPMPZXuoSs4mdu_wX/view?usp=drive_link)
 [video 7](https://drive.google.com/file/d/1n8sqfuOiayjw4Yz3V_YNmRJCV32LOC8q/view?usp=drive_link)
 
 ## Clase 03 Profundizando con Sistemas Numéricos y String-> Parte 2
 ### 1.1 Tipo NaN (Not a Number)
-https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94210/mod_lesson/intro/0_xUe5HglgQntK4aVJ.jpg
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/c4260236-807f-4ff0-9458-6e6efe020df7)
 [video 1](https://drive.google.com/file/d/1Awh9Yc1bYX5GEo7J2DSCh967P62Z0qk9/view?usp=drive_link)
 ## 1.2 Tipo Bool 
-https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94210/mod_lesson/intro/featured.jpg
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/f1718940-0107-41c3-87ce-be6b8f337ece)
+[VIDEO](https://drive.google.com/file/d/1HSeTaSIkmwNjstjIQ6VF9ptrMENwiCxm/view?usp=drive_link)
 ## Parte 1 -> Trabajamos con el constructor bool()
 [video 2](https://drive.google.com/file/d/1HSeTaSIkmwNjstjIQ6VF9ptrMENwiCxm/view?usp=drive_link)
 ## Parte 2 -> Utilizamos el tipo str (String)
@@ -71,15 +71,15 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94210/mod_lesson/intro/feat
 [video 8](https://drive.google.com/file/d/1tLwEZzOVZ3vr9gsRi7ZFqJGAJ8aD02qD/view?usp=drive_link)
 ## Parte 2 -> Consulta con el módulo math
 [video 9](https://drive.google.com/file/d/1DvDpA1bDfh_vtLEJUPZOZh0msPppLJTP/view?usp=drive_link)
-https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94210/mod_lesson/intro/image.jpeg
+[VIDEO 9](https://drive.google.com/file/d/1DvDpA1bDfh_vtLEJUPZOZh0msPppLJTP/view?usp=drive_link)
 
 ## Clase 04 Hoy hay CUESTIONARIO
-https://youtube.com/live/Z0uC_QwAGdM?feature=share
+[VIDEO YOUTUBE](https://youtube.com/live/Z0uC_QwAGdM?feature=share)
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/4ab79fce-c114-4965-920f-9a7a2c70e93b)
 ### 4.1 Hoy solo tendremos el cuestionario de Diseño para programadores -> deben tomar el cuestionario donde tendrán múltiples opciones, una de ellas es la correcta, 19 preguntas que deberán aprobar con 9, un resultado menor a este, hará que deban tomar nuevamente el cuestionario, la duración es de media hora, si en las dos oportunidades no has logrado el porcentaje deseado, deberás tomar nota, y enviarme en formato PDF las respuestas que creas correctas, siendo esta la última oportunidad, el propósito de esta metodología es que se aprendan bien los conceptos para una buena calidad de servicio en programación.
 
 ## Clase 05 Profundizando en String
-https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94212/mod_lesson/intro/1637739067090.gif
+[VIDEO 5](https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94212/mod_lesson/intro/1637739067090.gif)
 ### 5.1 Documentación -> doc string
 [video 1](https://drive.google.com/file/d/133XGTqDjReGgqoEAcYS0J5idwHV9Jhgc/view?usp=drive_link)
 ### 5.2 Dunder doc (__doc__) -> parte 1 y 2
