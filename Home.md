@@ -173,10 +173,54 @@ Gracias [Virginia Castellano](https://github.com/virginiacastellano)
 ### Paso 13 -> Colocar un título
 ### Paso 14 -> Pegar el código que obtuvimos desde la terminal en ubuntu => create
 ### Paso 15 -> ahora hacemos un git push origin master o main => elegir una de las dos .Si elegiste master y era main va a crear la rama master o viceversa.
+## Clase 10 Python en Entorno Profesional -> Parte 3
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/300ab288-b933-4c29-8d57-c8146ba37c3b)
+### Aquí esta el video en vivo desde el canal de YouTube:
+
+### 10.1 Configuramos el gitignore y el README.md
+[video 1](https://drive.google.com/file/d/1p0Ci0SUpE11CKqD1QpE086ElnCuRFA4k/view?usp=drive_link)
+### 10.2 Creamos la carpeta game con el archivo main.py El código está en el siguiente ->  enlace a GitHubCopy & Paste y luego jugamos 
+[video 2](https://drive.google.com/file/d/1V4ijs41VUMjNmINEPBoGGEGVw73kWF_h/view?usp=drive_link)
+### 10.3 ¿Qué es pip? -> el gestor de paquetes de python
+[video 3](https://drive.google.com/file/d/1BMdd3Rkb8R4gE_xis3ZxE9oFCARVOpHf/view?usp=drive_link)
+### 10.4 Instalación global de matplotlib
+[video 4](https://drive.google.com/file/d/11LY0NUlv68h6Z6bOeTg6PyKofPXeZT3D/view?usp=drive_link)
+### 10.5 Instalación del entorno virtual con los paquetes necesarios
+[video 5](https://drive.google.com/file/d/1auNQ0UAtsyp5ZdkMP-PHLE_1tV6zwa4u/view?usp=drive_link)
+### Aquí están los comandos para eliminar errores:
+
+# Crear entorno virtual con el nombre venv
+python3 -m venv venv
+# Activar entorno virtual
+source venv/bin/activate
+# pip freeze para verificar que no ha nada instalado aún
+pip3 freeze
+# Instalar 
+Antes de instalar Pillow(se instala con matplotlib), 
+asegúrate de haber instalado las dependencias:
+$ sudo apt-get install python-dev python-setuptools
+$ sudo apt-get install libtiff5-dev libjpeg8-dev zlib1g-dev libfreetype6-dev liblcms2-dev libwebp-dev tcl8.6-dev tk8.6-dev python-tk
+# pip freeze para verificar lo instalado solo en el entorno virtual
+pip3 freeze
+desde aquí vamos a instalar un paquete:
+pip3 install matplotlib + enter
+### 10.6 Creamos los archivos de main.py y charts.py
+[video 6](https://drive.google.com/file/d/1Ltph0OPtaxYqyziHCANjD8_qdaQN7W37/view?usp=drive_link)
+### 10.7 Configuramos el main.py y ejecutamos
+[video 7](https://drive.google.com/file/d/1iKidTdTCKgcNEi-IkYK4ubW4mNAaQdgR/view?usp=drive_link)
+### 10.8 Ahora vamos a ver algo de Docker by Francisco Rodeles
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/f1b2e0c0-0110-4da6-b0b8-548a2d172aaf)
+[video 8](https://drive.google.com/file/d/1_jFsXYHzZympZ1dLWhqyGEAaauRQzIjq/view?usp=drive_link)
+
+
+
+
+
 
 
 
 # Javascript
+
 
 ### Clase 01 E-commerce Básico Parte 01
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/e1375537-b5f9-4c82-b802-96dd71d7ed7e)
