@@ -410,7 +410,17 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94228/mod_lesson/intro/Capt
 [video 17](https://drive.google.com/file/d/1FVR0ScNvCW0pSIplshAa2nb-B_rEQKJd/view?usp=share_link)
 [Repositorio](https://github.com/DanielGuerrero03/Proyecto-PERN)
 
-
+## Clase 10 Proyecto con Firebase-react by Tamara Paccini y Osman Herrera -> Parte 1
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/66f75c5f-958b-4517-bed5-6aea64ae3e11)
+### Comenzamos hoy con el proyecto  de Tamara Piccini y Osman Herrera con Firebase y mucho más...
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/e81ee6e8-9c62-4ae1-8ea9-8b6bbe92e7d1)
+### 10.1 Introducción by Osman
+[video 1](https://drive.google.com/file/d/1j76wV38j660Q3kPPj3fvFgCUJhP5HT7k/view?usp=drive_link)
+### 10.2 Vite, configuración Router, Context, API y Ruta protegida by Tamara
+[video 2](https://drive.google.com/file/d/1xRjXIUL8lHKtmsbrjHS4M6g8JpsRs5Zn/view?usp=drive_link)
+### 10.3 Auth con Email y Contraseña -> Login & Register by Tamara
+[video 3](https://drive.google.com/file/d/19Zvzxp1P6krWjdx1zi6FTgzqDL0f8srg/view?usp=drive_link)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/19810410-beb9-4867-8ccd-8d975fdbcfa2)
 
 
 ## Diseño para desarrolladores
