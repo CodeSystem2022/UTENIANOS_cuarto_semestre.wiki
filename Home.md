@@ -650,6 +650,20 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94189/mod_lesson/intro/1_35
 ### Es importante que sepan: en el repositorio está el README donde están hechas algunas explicaciones más para guiarnos en la construcción de esta aplicación
 [Lectura recomendada de hoy](https://ed.team/blog/servidores-vs-serverless-cual-es-la-mejor-opcion?utm_source=brevo&utm_campaign=%20Newsletter%20151%20%20servidores%20vs%20serverless&utm_medium=email)
 
+## Clase 12 Proyecto Matías Carballo Parte 2
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/3cb22269-6069-4800-8d93-eeee33edb421)
+### 12.1 Explicación Service
+[video 1](https://drive.google.com/file/d/1RV179-Q3eqM1PlvmP1BByiWgaicSdN8s/view?usp=drive_link)
+### 12.2 Explicación Controller
+[video 2](https://drive.google.com/file/d/19h1edsfjRdGx6P0tyaSV7_PMQnFpW5h6/view?usp=drive_link)
+### 12.3 Explicación Exceptions
+[video 3](https://drive.google.com/file/d/11NV19jkL7UlhU7jSXKms76XxC-P41IZY/view?usp=drive_link)
+### 12.4 Explicación Cors
+[VIDEO 4](https://drive.google.com/file/d/1L-eW1esNy2HLqHg_IbronC8-4f_yB3r3/view?usp=drive_link)
+### 12.5 Explicación Open Api
+[video 5](https://drive.google.com/file/d/1zcYhR2-4skx60Pl6EbVww_K0NKOpDutn/view?usp=drive_link)
+### 12.6 Explicación Postman
+[video 6](https://drive.google.com/file/d/1SRkEsk7pR-7iPbmYr6rscXIp1s9Wt_RB/view?usp=drive_link)
 
 
 ## Node js
