@@ -802,6 +802,25 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94202/mod_lesson/intro/node
 ### 11.4 Definimos los resultados con async/await
 [video 4](https://drive.google.com/file/d/1kiuRZ7XSX06qS8KkAEBmp0muSqLF2bjo/view?usp=share_link)
 
+## Clase 12 Módulos -> global
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/f093524e-330a-4cda-bad9-8389566e620d)
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/c5401fbf-7868-412c-8b79-b0ef32688624)
+### 12.1 Introducción a módulos -> creamos una carpeta: modulos y un archivo: globales.js
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/00742195-9bc2-4b37-b31a-a318e4e0c870)
+[video 1](https://drive.google.com/file/d/1JMo7rIVgut2HzJ9xPOzUQOMk9trwWRlJ/view?usp=drive_link)
+[Documentación](https://developer.mozilla.org/en-US/docs/Web/API/Window/setImmediate)
+### 12.2 Veamos más documentación y hacemos pruebas -> global....setInterval
+[video 2](https://drive.google.com/file/d/1SR0UIG0Av7BCmwvACd9XOVEQp9eYxJG0/view?usp=drive_link)
+### 12.3 Vamos a ejecutar varias herramientas del módulo global -> setInterval, setImmediate, require, process...__dirname, __filename
+[video 3](https://drive.google.com/file/d/1uNGJcRH5riMLiHYvxaRAq945IfbGEnfa/view?usp=drive_link)
+### 12.4 Variables globales
+[video 4](https://drive.google.com/file/d/1y_etaRh7squyDHGHPaC21sw5dzUHYjuI/view?usp=drive_link)
+
+
+
+
+
+
 ## DISEÑO PARA DESARROLLADORES
 ### Diseño Clase 01
 1.1 El proceso creativo
