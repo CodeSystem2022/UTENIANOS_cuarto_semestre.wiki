@@ -432,6 +432,26 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94228/mod_lesson/intro/Capt
 [video 3](https://drive.google.com/file/d/19Zvzxp1P6krWjdx1zi6FTgzqDL0f8srg/view?usp=drive_link)
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/19810410-beb9-4867-8ccd-8d975fdbcfa2)
 
+## Clase 11 Proyecto con Firebase by Tamara Paccini y Osman Herrera -> Parte 2
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/50ac5e31-6ea0-43d6-8f09-1d6ca939208e)
+### Terminamos el semestre y la tecnicatura con este proyecto excelente de Tamara y Osman:
+### 11.1 React Hook Form
+[video 1](https://drive.google.com/file/d/1L3UpnyTc1psxdt1FTHLfnMTPY-F0sulX/view?usp=drive_link)
+### 11.2 Refactorización
+[video 2](https://drive.google.com/file/d/1GQ3bnJX_qGoJq7I-2rkJQjEdv21fxqL_/view?usp=drive_link)
+### 11.3 Tailwind
+[video 3](https://drive.google.com/file/d/16mu__D27r-4WUqQ7h8lt_J4-q86iPdE4/view?usp=drive_link)
+### 11.4 Firestore- Leer, Filtrar y Agregar Documentos
+[video 4](https://drive.google.com/file/d/1QShxpLN16UXkMchN9CNcaiflEUqt8Ir_/view?usp=drive_link)
+### 11.5 Reutilización de componentes, redireccionamiento de rutas
+[video 5](https://drive.google.com/file/d/1PUChwVPm8IjIz2evkvOmtYLOOBXJfwpZ/view?usp=drive_link)
+### 11.6 Reglas de Seguridad
+[video 6](Teclear aquí para VER el video 6)
+### 11.7 Deploy
+[video 7](Teclear aquí para VER el video 7)
+
+
+
 
 ## Diseño para desarrolladores
 ### Diseño Clase 01
