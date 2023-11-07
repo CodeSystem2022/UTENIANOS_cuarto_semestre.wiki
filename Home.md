@@ -212,12 +212,22 @@ pip3 install matplotlib + enter
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/f1b2e0c0-0110-4da6-b0b8-548a2d172aaf)
 [video 8](https://drive.google.com/file/d/1_jFsXYHzZympZ1dLWhqyGEAaauRQzIjq/view?usp=drive_link)
 
-
-
-
-
-
-
+## Clase 11 Python en Entorno Profesional -> Parte 4
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/dc3748a2-d346-49b2-82d0-c32f5ffd27fc)
+### 11.1 Descargar y pegar -> commitear y crear el entorno virtual
+[video 1](https://drive.google.com/file/d/1SY5aqHLPuYpx2meJ8LgA1PB6ghJeHTsH/view?usp=drive_link)
+### 11.2 Instalamos nuevamente las dependencias 
+[video 2](https://drive.google.com/file/d/1PSMjNjTDYnh-RTn2cV-sF5QwUQE4B6bb/view?usp=drive_link)
+### 11.3 Vamos a ver los archivos dentro de la carpeta app
+[video 3](https://drive.google.com/file/d/1FSoPQvRtgaqcEis6a7IdmJt2TLuihcxS/view?usp=drive_link)
+### 11.4 Vamos a la ejecución -> análisis y errores
+[video 4](https://drive.google.com/file/d/1qK9t2xWESfu8EMv26cczNn_NDGHPpdP6/view?usp=drive_link)
+### 11.5 Hacemos mejoras y ajustes importantes -> probamos y ejecutamos Parte -> 1
+[video 5](https://drive.google.com/file/d/1LyOyfSAwJDNz9qyvBqjgmjBw0J0emPia/view?usp=drive_link)
+### [Teclear aquí para VER el video 5](https://drive.google.com/file/d/1LyOyfSAwJDNz9qyvBqjgmjBw0J0emPia/view?usp=drive_link)
+[video 6](https://drive.google.com/file/d/1DIeSaVeB1dD4oIJpQYDezj249alfgKAo/view?usp=drive_link)
+### Parte -> 3 terminamos commiteando todo
+[video 7](https://drive.google.com/file/d/189e4PLXgJ-kQhejoFjOLr6a7w89hUMCq/view?usp=drive_link)
 
 # Javascript
 
