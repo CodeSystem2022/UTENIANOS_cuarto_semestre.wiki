@@ -695,6 +695,27 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94189/mod_lesson/intro/1_35
 ### 12.6 Explicación Postman
 [video 6](https://drive.google.com/file/d/1SRkEsk7pR-7iPbmYr6rscXIp1s9Wt_RB/view?usp=drive_link)
 
+## Clase 13 Proyecto Matías Carballo Parte 3
+![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/bf52cb63-9a48-4bb0-ad3e-86a1c4e56f2b)
+### 13.1 Explicación del HTML y CSS
+[video 1](https://drive.google.com/file/d/13f1CsMuyPKfYiGMP4oqkU2wOtqHMNfne/view?usp=drive_link)
+### 13.2 Aclaración de error en CloudFlare y SweetAlert
+[video 2](https://drive.google.com/file/d/115EOPqPNUOxxx2Vp2nykwEXkBjgdPNGH/view?usp=drive_link)
+### 13.3 Explicación del path y el sendTask
+[video 3](https://drive.google.com/file/d/1FEXK6jEM00oZ1QGnOefBzW_DvJymoZQJ/view?usp=drive_link)
+### 13.4 Explicación del getTask, el checkTask y deleteTask
+[video 4](https://drive.google.com/file/d/1baPl-yoyP4zx0vnw1wy-P_ZoQazBBoDR/view?usp=drive_link)
+### 13.5 Explicación del checkComplete
+[video 5](https://drive.google.com/file/d/1RpvGIpVAQ54ih5_dQY6YW2--EwKpOZiU/view?usp=drive_link)
+### 13.6 Explicación dateElement y deletelco
+[video 6](https://drive.google.com/file/d/1p4W6tCYcjL3WzJnVmZ2gCeFrRuQky7hY/view?usp=drive_link)
+### 13.7 Explicación addTask
+[video 7](https://drive.google.com/file/d/1r1hgKxrsgLl7pkG9LtVDcUm6vQlHejVz/view?usp=drive_link)
+### 13.8 Explicación de displayTasks
+[video 8](https://drive.google.com/file/d/1Jgh-ci8XTR7lNwuZAY8_qEEhDE6Tb5pn/view?usp=drive_link)
+### 13.9 Explicación date, script.js y muestra final del proyecto
+[video 9](https://drive.google.com/file/d/1T4VDOMfJl3A-u3VDAL2_bEDRPNkocNDP/view?usp=drive_link)
+
 
 ## Node js
 ![image](https://github.com/CodeSystem2022/UTENIANOS_cuarto_semestre/assets/98441984/e952e8dc-90f7-47a2-bae7-b1d9523ccf03)
