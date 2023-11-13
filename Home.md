@@ -1,6 +1,7 @@
 # Welcome to the UTENIANOS_cuarto_semestre wiki!
 # Desde el equipo Utenianos se crea la wiki con el objetivo de mostrar el marco teórico para el desarrollo de  los lenguajes Python, Javascript ,Java y entorno de NodeJs. Cómo así también diseño para desarrolladores. 
-## Las actividades de la Tecnicatura Superior en Programación, en las cátedras de Laboratorio IV y Metodología de Sistemas 2023 están a cargo del Profesor Ariel Betancoud. 
+## Las actividades de la Tecnicatura Superior en Programación, en las cátedras de Laboratorio IV y Metodología de Sistemas 2023 están a cargo del Profesor Ariel Betancoud. Los cuales nos aportaron los conocimientos necesarios para la elaboración del proyecto integrador con los conocimientos de las demás cátedras en la Tecnicatura Superior en Programación - UTN San Rafael Mendoza.
+[Video ecomerce Ecosomier Mendoza](https://youtu.be/BsK-qyIdmEE)
 # **LABORATORIO IV**
 
 # Python
